@@ -60,7 +60,7 @@ showDateUpdated: true
 ## 2026 主流平台快速介绍
 
 - **[EZsub](https://ezsubaetn.ezsub.com/)**：ChatGPT、Claude、Gemini AI 订阅 / 额度稳定充值！新用户 ChatGPT Plus **139 元起**，当前优惠码：{{< copy-code "XK135M" >}}。ChatGPT 支持自助充值到自己账号，不用提供密码；同时覆盖 Netflix、YouTube Premium、Spotify 等流媒体，支持支付宝、微信付款。
-- **[FamilyPro](https://familypro.io/?utm_source=jerrykik.github.io/ai-subscribe-guide&utm_medium=referral&utm_campaign=hezu&utm_content=pos-middle-01&invite=HJa89c5c&promo=qyyx)**：强调售后质保，支持退款与替换承诺较强，品类覆盖广（流媒体 + AI + 办公工具），支持多种支付，信用卡，加密货币，支付宝，微信。
+- **[FamilyPro](https://familypro.io/?utm_source=jerrykik.github.io/ai-subscribe-guide&utm_medium=referral&utm_campaign=hezu&utm_content=pos-middle-01&invite=067a0d99&promo=qyyx)**：强调售后质保，支持退款与替换承诺较强，品类覆盖广（流媒体 + AI + 办公工具），支持多种支付，信用卡，加密货币，支付宝，微信。
 - **[银河录像局](https://nf.video/K2wPi)**：流媒体 + AI 覆盖完整，售后能力强，适合长期重度用户。
 - **[ihezu（奈飞小铺 / 爱合租）](https://ihezu.ink/H7wrGz)**：运营时间长，主打奈飞拼车，短租与自发车机制灵活，小众服务品类相对丰富。
 - **[星际放映厅](https://naifeistation.com/)**：自动化交付 + 独立车位路线，流媒体与 AI 配置均衡。

@@ -137,7 +137,7 @@ OpenAI 官方**不支持**账号共享，但技术上目前仍可能多人登录
 
 **参考倾向**（多源整理，非排名承诺）：
 
-- **相对稳定 + 有售后**：可以先了解有明确补偿机制的平台（如 <a href="https://familypro.io/en/products/chatgpt-top-up?utm_source=jerrykik.github.io/ai-subscribe-guide&utm_medium=referral&utm_campaign=chatgpt-plus-shared-account-risks-limits-guide-2026&utm_content=pos-middle-01&invite=HJa89c5c&promo=qyyx" rel="nofollow">FamilyPro</a> 这类服务）。
+- **相对稳定 + 有售后**：可以先了解有明确补偿机制的平台（如 <a href="https://familypro.io/en/products/chatgpt-top-up?utm_source=jerrykik.github.io/ai-subscribe-guide&utm_medium=referral&utm_campaign=chatgpt-plus-shared-account-risks-limits-guide-2026&utm_content=pos-middle-01&invite=067a0d99&promo=qyyx" rel="nofollow">FamilyPro</a> 这类服务）。
 - **极致低价**：GamsGo 等，需要接受隐私和稳定性上的波动。
 - **长期或重要用途**：别再多人共享一个账号，换成独立账号，或者 Business 每人一席。
 
