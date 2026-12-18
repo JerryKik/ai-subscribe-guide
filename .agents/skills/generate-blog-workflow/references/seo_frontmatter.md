@@ -107,33 +107,35 @@ If available, validate these post-build with Search Console:
 
 Treat this as a release gate, not a suggestion. Final score must be `100/100`.
 
+Aligned with Google helpful-content / E-E-A-T concepts (Trust heaviest). Default reader: **China-region Chinese (`zh-cn`)**. Full writing bar: [blog-seo-content-create](../../blog-seo-content-create/SKILL.md) and [eeat-cn-writing.md](../../blog-seo-content-create/references/eeat-cn-writing.md).
+
 Scoring rubric:
 
-- 20 points: Search intent alignment
+- 20 points: Search intent + user-first purpose
   - `title`, `description`, intro, and main sections solve the same user problem.
-  - The promise in search snippet matches what the article actually delivers.
+  - Snippet promise matches delivery; page exists to help the reader, not to rank for its own sake.
+- 15 points: E-E-A-T signals in the main content
+  - Experience and/or expertise visible (first-hand use, reproducible steps, clear limits).
+  - Authoritative sources for key claims; Trust intact (dates, no hype, YMYL caution when money/accounts are involved).
 - 15 points: Keyword and entity strategy
-  - One primary keyword cluster is clear and naturally repeated.
+  - One primary keyword cluster is clear and naturally repeated (CN phrasing for zh-cn).
   - Supporting entities and variants are present without stuffing.
-- 15 points: SERP snippet quality
+- 10 points: SERP snippet quality
   - `title` is within 40-60 characters.
   - `description` is within 140-160 characters.
-  - Snippet copy is specific, concrete, and avoids clickbait.
-- 10 points: Information architecture
+  - Snippet copy is specific, concrete, and avoids clickbait / SEO-filler openings.
+- 10 points: Information architecture + CN scanability
   - One page `h1` from template; Markdown body starts at `h2`.
-  - `h2 -> h3` hierarchy is logical and not decorative.
+  - `h2 -> h3` hierarchy is logical; opening front-loads the conclusion for Chinese mobile readers.
 - 10 points: Internal and external linking
   - Internal links are relevant and use descriptive anchor text.
   - External links are authoritative and use `rel="nofollow"` when applicable.
-- 10 points: Trust and freshness
+- 10 points: Trust and freshness (operational)
   - Facts, versions, pricing, commands, and dates are verified.
-  - Explicit freshness markers are synced to current verification date.
-- 10 points: Rich results readiness
-  - Frontmatter and body stay consistent with structured-data fields.
-  - No conflicts between title/headline/description and visible page semantics.
-- 10 points: Media and accessibility
+  - Explicit freshness markers are synced to the current verification date.
+- 10 points: Media, clarity, and page experience basics
   - Images (if present) include meaningful alt text and contextual placement.
-  - Readability is high and phrasing is clear for the target locale.
+  - Phrasing is clear for the target locale; no wall-of-text or brochure AI voice in the opening screen.
 
 Fail conditions (must fix before delivery):
 
@@ -144,9 +146,12 @@ Fail conditions (must fix before delivery):
 - Missing references section when citations are present
 - Stale explicit freshness date markers
 - Canonical/hreflang inconsistency in multilingual variants
+- Critical Trust failure (fabricated authority, undated money claims, title promises the body cannot deliver)
+- zh-cn draft that fails the E-E-A-T / CN checklist with no remediation plan
 
-Required output note for AI-generated content:
+Required output note:
 
 - Include a short "SEO checklist" with each rubric line marked pass/fail.
+- Note E-E-A-T / CN gate pass/fail in one line.
 - If all pass, report `SEO score: 100/100`.
 - If any line fails, keep revising until score reaches `100/100`.

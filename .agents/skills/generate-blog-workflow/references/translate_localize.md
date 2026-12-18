@@ -17,9 +17,8 @@ Use this reference when producing another language version of an article or loca
 - `translationKey`
 - Any translated/localized file you edit should sync `updatedDate` to today's date (`YYYY-MM-DD`).
 - If the post has explicit freshness dates (`as of`, `last checked on`, `截至`, `最后核对日期`), update and align those dates across all edited language versions.
-- If the post includes reference links, each language version should end with a localized final reference section:
-  - non-Chinese: `## References`
-  - Chinese: `## 官方参考`
+- 各语言版本里的价、模型和核对日必须是同一批打开的页面。某一语言还留着旧价，先打开页面换掉，不能只翻译旧数字
+- 链接留在对应段落。正文已经出现过的 URL 不再单列「官方参考」
 - Run `npm run check:references` after translation/localization changes when references are present.
 
 ## What may change across languages

@@ -2,6 +2,8 @@
 
 This template is designed for quickly building a **Hugo + Blowfish** multilingual content site.
 
+**Default audience:** China-region Chinese readers (`zh-cn`). Writing must follow **E-E-A-T** (Experience, Expertise, Authoritativeness, Trustworthiness — Trust heaviest) and everyday Chinese reading habits (conclusion first, short scanable sections, concrete evidence). See `.agents/skills/blog-seo-content-create/SKILL.md`.
+
 ## What this file is for
 
 - A **skill index** and **task routing** guide for agents working in this repo.
@@ -9,10 +11,13 @@ This template is designed for quickly building a **Hugo + Blowfish** multilingua
 
 ## Default content workflow (recommended order)
 
-1. **Keyword & intent**: `.agents/skills/blog-seo-keyword-select/SKILL.md`
-2. **Draft writing (voice & structure)**: `.agents/skills/blog-seo-content-create/SKILL.md`
-3. **Post-draft checks (quantitative gate)**: `.agents/skills/blog-seo-content-check/SKILL.md`
+1. **Keyword & intent** (CN phrasing, `geo=CN`): `.agents/skills/blog-seo-keyword-select/SKILL.md`
+2. **Draft writing** (E-E-A-T + CN voice & structure): `.agents/skills/blog-seo-content-create/SKILL.md`
+3. **Post-draft checks** (TD / SEO100 / E-E-A-T gate): `.agents/skills/blog-seo-content-check/SKILL.md`
 4. **File naming / frontmatter / multilingual / build validation**: `.agents/skills/generate-blog-workflow/SKILL.md`
+
+E-E-A-T self-check: `.agents/skills/blog-seo-content-create/references/eeat-cn-writing.md`  
+De-AI (platform-adapted, not wholesale humanizer): `.agents/skills/blog-seo-content-create/references/cn-anti-ai.md`
 
 ## Skills included in this template
 
@@ -39,8 +44,7 @@ This template is designed for quickly building a **Hugo + Blowfish** multilingua
 ## Build validation
 
 ```bash
-cd /Users/zhangjane/home_work_space/content-site-template
+cd /Users/zhangjane/home_work_space/ai-subscribe-guide
 hugo
 hugo server
 ```
-

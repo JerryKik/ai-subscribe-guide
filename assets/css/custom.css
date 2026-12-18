@@ -365,6 +365,45 @@ body::after {
   opacity: 1;
 }
 
+/* warning-box 的 Tailwind 颜色类不会被主题编译，提醒色写在这里 */
+.callout-warning {
+  border: 2px solid #d97706;
+  border-left-width: 6px;
+  background: #fffbeb;
+  color: #78350f;
+}
+
+.callout-warning > p:first-child {
+  font-size: 1.05rem;
+  color: #92400e;
+}
+
+.callout-warning ol,
+.callout-warning ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.callout-warning li + li {
+  margin-top: 0.45rem;
+}
+
+.callout-warning a {
+  color: #b45309;
+  text-decoration: underline;
+}
+
+html.dark .callout-warning {
+  border-color: #f59e0b;
+  background: #451a03;
+  color: #fde68a;
+}
+
+html.dark .callout-warning > p:first-child,
+html.dark .callout-warning a {
+  color: #fbbf24;
+}
+
 /* Promo callout (warning-box level="promo"); Tailwind color utilities in the shortcode are not compiled by the theme */
 .callout-promo {
   border: 2px solid #f59e0b;

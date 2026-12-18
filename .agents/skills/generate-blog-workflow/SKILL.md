@@ -1,13 +1,22 @@
 ---
 name: generate-blog-workflow
-description: File naming, frontmatter, translationKey, build validation, and reference section rules for this Hugo + Blowfish multilingual blog repo. Use for new posts, rewrites, translations, localization, fact-checking, and review. Writing voice and structure see blog-seo-content-create; SEO keywords see blog-seo-keyword-select; post-draft checks see blog-seo-content-check.
+description: >
+  File naming, frontmatter, translationKey, build validation, and reference section rules
+  for this Hugo + Blowfish multilingual blog repo (default zh-cn). Use for new posts,
+  rewrites, translations, localization, fact-checking, and review. Writing voice / E-E-A-T /
+  CN habits → blog-seo-content-create; keywords → blog-seo-keyword-select; post-draft gates →
+  blog-seo-content-check.
+metadata:
+  version: 3.0.0
 ---
 
 # generate-blog-workflow
 
 This skill is the **framework baseline** for blog work in this repo: file naming, frontmatter, multilingual setup, translationKey, build validation, and reference sections.
 
-**Out of scope for this skill:** writing voice, tone, style, AI-likeness reduction, keyword density. Those belong to dedicated skills.
+**Out of scope for this skill:** writing voice, E-E-A-T drafting, CN reading-habit prose, keyword density. Those belong to dedicated skills.
+
+Default content language: **`zh-cn`（中国地区读者）**.
 
 ---
 
@@ -15,11 +24,11 @@ This skill is the **framework baseline** for blog work in this repo: file naming
 
 | Stage | Skill |
 |-------|-------|
-| Topic and keyword research | [blog-seo-keyword-select](../blog-seo-keyword-select/SKILL.md) |
-| Draft writing (voice / structure / perspective) | [blog-seo-content-create](../blog-seo-content-create/SKILL.md) |
-| Post-draft checks (TD / density / script) | [blog-seo-content-check](../blog-seo-content-check/SKILL.md) |
-| Chinese AIGC score reduction (after writing) | [humanize-chinese](../humanize-chinese/SKILL.md) |
-| Academic paper AIGC reduction | [paper-humanizer-skill](../paper-humanizer-skill/SKILL.md) |
+| Topic and keyword research (CN default) | [blog-seo-keyword-select](../blog-seo-keyword-select/SKILL.md) |
+| Draft writing (E-E-A-T / CN voice / structure) | [blog-seo-content-create](../blog-seo-content-create/SKILL.md) |
+| Post-draft checks (TD / density / SEO100 / E-E-A-T gate) | [blog-seo-content-check](../blog-seo-content-check/SKILL.md) |
+| E-E-A-T + CN checklist (reference) | [eeat-cn-writing.md](../blog-seo-content-create/references/eeat-cn-writing.md) |
+| Optional post-hoc Chinese AIGC scrub | `humanize-chinese` (if installed) |
 | Site-wide technical SEO | [seo-audit](../seo-audit/SKILL.md) |
 | AI answer citations and extractable blocks | [ai-seo](../ai-seo/SKILL.md) |
 
@@ -72,18 +81,18 @@ Load only the files relevant to the current task.
 - `title`: 40–60 characters (hard rule)
 - `description`: 140–160 characters (hard rule)
 - `translationKey`: consistent across all language variants of the same article
-- `updatedDate`: sync to today (`YYYY-MM-DD`) after any edit
-- If the post contains explicit freshness markers (`as of`, `last checked on`, `截至`, `最后核对日期`), update those date strings in every edited language file
+- `updatedDate`: 价、模型、发票或入口这次真的换过，才改成当天（`YYYY-MM-DD`）。只改措辞不改日期
+- 正文里的核对日（`截至`、`最后核对日期`、`as of`、`last checked on`）只有重新打开页面、换过数字之后才改。没打开就留旧日期，或删掉这条旧价
 
 ### Multilingual
 - Treat Chinese and English as separate writing tasks, not word-for-word translation
 - `translationKey` and `locale` must be consistent across language files
 - Facts, product claims, and data must be consistent across language variants
 
-### Reference section
-- Required when the post cites external sources
-  - Non-Chinese posts: `## References`
-  - Chinese posts: `## 官方参考`
+### 数据来源
+- 价、模型、汇率、发票、监测必须来自这次打开的该站页面或写明窗口的监测页，并在数字旁边写核对日
+- 博客、论坛、旧稿转述不算事实。活动截止日已过，标「已过期」或删掉
+- 链接写在对应段落里，外链 `rel="nofollow"`。正文已经出现过的 URL，不要再单列「官方参考」重复一遍
 
 ### External links
 - Default to `rel="nofollow"`

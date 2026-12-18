@@ -2,11 +2,25 @@
 
 Use this reference when writing, rewriting, localizing, or reviewing blog content in any language and on any topic.
 
+**Site default:** `zh-cn` — optimize for **China-region everyday reading** (mobile scan, conclusion first). English is a separate localization task, not a literal mirror.
+
+Voice / E-E-A-T bar: [blog-seo-content-create](../../blog-seo-content-create/SKILL.md).
+
 ## Goal
 
 - Make prose read naturally for native readers of the target language.
 - Remove ambiguity in facts, scope, timelines, quantities, and reasoning.
 - Keep content concise without sounding abrupt or mechanical.
+
+## Chinese (zh-cn) reading habits
+
+- Front-load the answer or judgment; explain after.
+- Prefer short paragraphs; one idea per paragraph.
+- H2s should sound like real questions or concrete scene labels — not “深度解析 / 全面解读”.
+- Address the reader as 你; narrate what 我 did when claiming experience.
+- Put risks and limits next to the step they belong to.
+- Cut essay transitions: 「值得注意的是」「综上所述」「在…的背景下」「不仅…更是…」.
+- Prefer concrete nouns (入口名、价格、日期) over abstract stacks.
 
 ## Default pass order
 
@@ -14,7 +28,7 @@ Use this reference when writing, rewriting, localizing, or reviewing blog conten
 2. Ensure each section answers one clear reader question.
 3. Keep one core claim per sentence.
 4. Re-check numbers, units, dates, versions, and scope labels.
-5. Do one final readability pass from top to bottom.
+5. Do one final readability pass from top to bottom (on phone-width if zh-cn).
 
 ## Hard rules
 

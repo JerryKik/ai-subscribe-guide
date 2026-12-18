@@ -1,13 +1,13 @@
 ---
-title: "2026年国内API中转站深度对比测评：六家平台稳定性、价格与接入便利性怎么选？"
-headline: "2026年主流API中转站对比：六家平台的稳定性、价格与接入便利性"
-description: "2026年12月更新API中转站测评：对比88code、reclaude、easyrouter、zenmux、crun、GalaxisRouter六家平台，并写清中转查72小时可用率与100分制总分怎么算。从模型来源、稳定性、价格和接入便利性帮你选站；价格与折扣以各站结算页为准，下单前先核对。"
-summary: "中转站市场良莠不齐。本文对比六家主流平台，并说明中转查近72小时可用率与总分计算口径，方便你对照实时榜再决定充哪家。"
+title: "2026年国内API中转站深度对比测评：六家平台的模型、价格、发票与接入怎么选？"
+headline: "2026年六家API中转站对比：模型覆盖、公开价格、发票和接入"
+description: "截至2026年12月18日：对照88code、reclaude、easyrouter、zenmux、crun、GalaxisRouter六家。看模型从哪来、公开价目页链到哪，以及页面有没有写开发票；近72小时服务可用性附了中转查截图，不当成长期承诺。单价以各站当时页面为准，下单前再对一下。"
+summary: "六家中转站对照：模型从哪来、怎么接入、公开价格页和发票。近 72 小时服务可用性看中转查，只覆盖这三天。"
 date: 2026-05-28
-lastmod: 2026-12-16
-updatedDate: 2026-12-16
+lastmod: 2026-12-18
+updatedDate: 2026-12-18
 translationKey: "api-zhongjuanzhan-duibi-ceping-2026"
-featureimage: "images/api-web/api-web-compare.webp"
+featureimage: "images/api-web/api-web-compare-cover.jpg"
 tags: ["API中转站", "Claude", "ChatGPT", "AI工具", "开发者"]
 categories: ["工具"]
 robots: "index,follow,max-image-preview:large"
@@ -18,229 +18,181 @@ showReadingTime: true
 showDateUpdated: true
 ---
 
-> **核心提示**：API中转站不是"黑产"，而是解决开发者真实痛点的便利服务。但市场乱象丛生，选错平台可能遇到模型降级、突然跑路、数据泄露等问题。本文按实际使用需求对比六家主流平台；后半把中转查的计分口径说清楚，方便你对照实时可用率，别只盯宣传折数
+2026 年六家国内 API 中转站，按模型、价格、发票和接入来选：一个 Key 调很多模型选 [zenmux](https://zenmux.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)，视频和图像选 [crun](https://crun.ai/zh?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)，Claude Code / Codex 要人民币和发票选 [GalaxisRouter](https://galaxisrouter.com/sign-up?aff=GQEv)。
 
 ## 中转站是什么？为什么开发者需要它？
 
-简单来说，**API中转站**（也叫Token中转、API代理、模型聚合平台）就是把官方AI模型的访问权"批发拆零售"给国内用户的中介服务。
+OpenAI、Claude 的官方域名在国内经常打不开，官方又多半只收海外信用卡，注册还要海外手机号。中转站给你一个 Base URL 和一把 Key，用来调 GPT、Claude、Gemini，有的还能调图像和视频。
 
-它解决的核心痛点有三类：
+官方 Claude Opus 用得猛，一天几十到上百美元都有。中转站靠批量采购、企业协议或地区价差打折，宣传里常见三折到一折。真实单价以各站价目页为准。
 
-**1. 无法直接访问官方API**
-- 网络限制：OpenAI、Anthropic（Claude）官方域名在国内常受干扰，生产环境挂代理容易封号；
-- 支付壁垒：只接受海外信用卡，国内支付工具普遍被拒；
-- 注册门槛：需要海外手机号和地址，账号容易被封且资金不退。
+用之前先知道这几件事：
 
-**2. 想低价使用**
-- 官方Claude Opus重度使用一天可能花几十到上百美元；
-- 中转站通过批量采购、企业协议、地区价差，能实现30%–90%折扣。
-
-**3. 多模型统一与便利性**
-- 一个Base URL + 一个Key，即可调用GPT、Claude、Gemini和图像/视频模型；
-- 省去适配多个SDK的工程成本，还可能有智能路由、fallback和成本优化。
-
-**重要风险提醒**（先看为快）：
-
-- **模型降级/注水**：付Opus的钱实际给Haiku或国产模型，输出变笨（即所谓的“掺水”或“模型替换”行为，详情可参考本站[《中国低价购买Claude Tokens及中转站经济解析》](/articles/how-to-buy-cheap-claude-tokens-china-transfer-station-2026/)）；
-- **封号跑路**：号池类平台常见，尤其是在官方风控政策收紧时极易发生；
-- **数据泄露**：部分平台可能倒卖 Prompt 和输出用于模型微调训练（日志变现通常是超低价中转站获取利润的隐蔽手段）；
-- **法律合规**：未经授权转售境外大模型 API 在跨境数据出境与生成式 AI 监管上存在多重法律红线与入罪风险（详情可参考本站[《AI算力套利与API转售三类灰产法律风险》](/articles/ai-suanli-tao-li-api-zhuan-shou-hui-chan-falv-fengxian-2026/)），建议优先选择**官方/授权渠道**的正规聚合平台。
+- 付了 Opus 的钱，跑出来的可能是 Haiku 或别的模型。本站另有一篇 [低价买 Claude Token 和中转站怎么赚钱](/articles/how-to-buy-cheap-claude-tokens-china-transfer-station-2026/)。
+- 号池类在官方收紧风控时更容易断。
+- 有的站会留 Prompt 和输出，拿去训练或倒卖。超低价站更常见这种做法。
+- 没授权就转售境外模型 API，在数据出境和生成式 AI 监管上有法律风险，见 [API 转售的法律风险](/articles/ai-suanli-tao-li-api-zhuan-shou-hui-chan-falv-fengxian-2026/)。能核对到来源的聚合站，比纯号池好查。
 
 ---
 
 ## 用什么标准来测评？
 
-我们不看营销话术，只看**开发者真实会关心的三个维度**：
+三件事：
 
-### 维度一：规模稳定性与模型来源（最核心）
-- **流量与服务规模**：高并发场景下稳定性如何？平台是否有处理一定用户流量的能力？
-- **模型覆盖**：是否覆盖热门模型（Claude 4系列、GPT-5系列、Gemini等）？
-- **API来源**：是否源于官方或授权渠道，而非纯号池/逆向Key？来源是长期稳定和合规性的根本保障。
-
-### 维度二：文档清晰度与一键接入便利性
-- 文档是否清晰易读？有无完整示例代码、常见问题解答？
-- 是否支持**一键创建API Key**，能否直接兼容OpenAI/Anthropic接口？
-- Dashboard是否直观，充值、用量监控操作是否方便？
-
-### 维度三：计费形式与价格性价比
-- 计费形式：按Token实时扣费、订阅固定额度，还是Credits预充值？
-- 真实性价比：宣传价格 vs 实际体验、量大是否更便宜、新用户福利如何？
-
-下面分两类进行实测：**Claude Code垂直平台（号池类）** 和 **通用多模型聚合平台（更推荐）**。
+- **模型和来源**：覆盖哪些模型；Key 是官方或授权渠道，还是号池、逆向。来源决定以后还能不能查、会不会突然断。近 72 小时服务可用性看中转查。
+- **怎么接**：文档里有没有示例；能不能自己建 Key，兼容 OpenAI 或 Anthropic；充值和用量在不在同一张后台里。
+- **怎么收费**：按 Token、包月，还是先充积分。宣传折扣和页面上的单价分开看。
+- **发票和售后**：公开页写没写发票、客服或质保。
 
 ---
 
 ## Claude Code垂直平台测评（号池类）
 
-这类平台主要服务重度使用Claude Code的开发者，通过共享Max/Pro账号额度或号池方式提供低价访问（关于个人/共享账号的使用限制与风控概率，可对照本站[《ChatGPT Plus共享风险与合租拼车全攻略》](/articles/chatgpt-plus-shared-account-risks-limits-guide-2026/)中的共享机制分析）。共同特点是**因风控问题频繁中断，高流量/高并发场景稳定性有限**。尤其是在 Anthropic 实施严格的身份与活体验证新规（参考本站[《Claude实名验证新规与风险应对》](/articles/claude-identity-verification-openai-assist-analysis-2026/)）后，号池类平台的风控失效概率正在大幅上升。
+这两家主要给重度用 Claude Code 的人，靠共享 Max/Pro 额度或号池把价格压低。共享账号的限制和风控，可以对照 [ChatGPT Plus 共享和合租](/articles/chatgpt-plus-shared-account-risks-limits-guide-2026/)。号池在官方收紧风控时容易断，Anthropic 加上身份和活体验证之后更明显，见 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/)。
 
 ### [88code.org](https://www.88code.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)
 ![88code.org](images/api-web/88-code.webp)
-- **规模与稳定性**：号池模式，用户反馈服务经常不可用，长期稳定性不足，难以支撑生产使用。
-- **模型覆盖与来源**：专注Claude Code（Opus/Sonnet），来源为号池，非官方直连。
-- **文档与接入**：提供API Key创建流程，按Token收费，文档以截图为主，较为简单。
-- **计费与性价比**：充值额度创建Key，按实际Token消耗计费。宣传价格极低，但**个人实测体验与宣传不符**，服务经常长期不可用，性价比大打折扣。
-- **总结**：便宜是最大卖点，但稳定性差，不适合需要可靠服务的场景。**推荐指数：★☆☆☆☆**（仅短期体验）。
+- **来源**：号池。2026-12-18 公开在售套餐写的是 Claude Code 和 Codex。
+- **接入**：能建 API Key，按 Token 扣。文档大多是截图。
+- **价格**：公开在售接口只有三档按量，更新时间 2026-03-10：¥66 对应 $180，¥998 对应 $3200，¥5288 对应 $18000。说明里写 CC 目前动态 2–3 倍率。文档站套餐页仍标 2025-11-15，上面还有 PLUS ¥198、PRO ¥398、MAX ¥698，和这个接口对不上。以登录后结算页为准。我自己用的时候经常不可用。
+- **推荐指数：★☆☆☆☆**，只适合短期试。
 
 ### [reclaude.ai](https://reclaude.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)
 ![reclaude.ai](images/api-web/reclaude.webp)
-- **规模与稳定性**：号池拼车模式，稳定性一般，共享账号存在风控风险，高峰期可能受影响。
-- **模型覆盖与来源**：Claude Code（直连Claude，Max 20x额度，月限约4000美元），来源为号池共享账号。
-- **文档与接入**：**必须下载ReClaude客户端**，只能在Claude Code中使用，不支持普通API Key直接调用。套餐分单人/拼车（2/4/8人），设备数有严格限制，接入门槛较高。
-- **计费与性价比**：主推订阅拼车模式（固定月费共享额度），也有按量套餐（无加价，按真实美元成本）。拼车人越多越便宜，但**每人可用额度按比例大幅减少**。
-- **总结**：拼车模式有价格优势，但**接入不灵活（必须客户端）**、设备和额度限制明显。**推荐指数：★★★☆☆**（适合接受客户端限制的Claude用户，官方有质保）。
+- **来源**：号池拼车，共享官方订阅账号，直连 Claude。高峰期会受风控影响。
+- **接入**：必须装 ReClaude 客户端。Claude Code，以及 Claude 桌面端的 Chat / Cowork / Design；文档还写了 VS Code 和 Cursor。不能拿普通 API Key 按 token 自己调。
+- **价格**：官网和文档一致，文档最后修改 2026-12-08。Max 两人拼车 ¥800/月，独享 Max ¥1500/月，独享 Ultra ¥2800/月。按订阅额度计费。按量套餐 2026-10-28 下线。Codex 是另一套组织，不在这三档里。文档写了封号换号质保。
+- **推荐指数：★★★☆☆**。能接受必须用客户端的人可以看。
 
-**号池类平台小结**：能做到很低价格，但**稳定性是硬伤**。适合预算极低且能接受波动的用户，不适合生产环境。
+号池能把价格压得很低，中断也多。预算紧、断了能等的人可以用；要一直在线的生产调用，别放在这里。
 
 ---
 
 ## 通用多模型聚合平台测评（更推荐）
 
-这类平台通常对接官方或授权渠道，提供**统一OpenAI兼容接口**，支持更多模型，适合开发者集成到自己的应用或Agent中。
+这四家对外说对接官方或授权渠道，接口按 OpenAI 那套来，模型比号池多，适合接到自己的程序里。
 
 ### [easyrouter.io](https://easyrouter.io/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)
 ![easyrouter.io](images/api-web/easyrouter.webp)
-- **规模与稳定性**：云厂商合作定位，强调稳定，适合有一定流量需求的用户。
-- **模型覆盖与来源**：支持主流模型（GPT、Claude等），来源为云厂商合作渠道，相对正规。
-- **文档与接入**：提供标准API对接，兼容性较好，支持创建Key后直接使用，Dashboard清晰。
-- **计费与性价比**：价格接近官方或略低。以GPT-5.1-codex限时活动（至2026/5/30）为例：
-  - 输入：约 **$1.0625 / MTok**（官方约$1.25，**约8.5折**）
-  - 输出：约 **$8.50 / MTok**（官方约$10，**约8.5折**）
-  - 按Token计费，灵活性高；平时价格与官方基本持平，活动期有明显优势。
-- **总结**：透明度较高，**适合追求稳定且偶尔想吃折扣**的用户。**推荐指数：★★★☆☆**。
+- **来源**：页面上写的是云厂商合作。
+- **接入**：标准 API，建 Key 就能用，后台看得清用量。
+- **模型与价格**：2026-12-18 价格页公开 143 个模型，名称见后面的模型对照。`gpt-5.1-codex` 现价输入 **$1.25 / 1M**、输出 **$10 / 1M**。写到 2026/5/30 的 8.5 折不在这张表上。全表在 [价格页](https://easyrouter.io/pricing)。
+- **推荐指数：★★★☆☆**。
 
 ### [zenmux.ai](https://zenmux.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)
 ![zenmux.ai](images/api-web/zenmux.webp)
-- **规模与稳定性**：企业级AI模型聚合平台，强调多提供商failover、全球边缘加速，适合较高流量和生产环境。
-- **模型覆盖与来源**：**近百个模型**，覆盖OpenAI、Anthropic、Google、DeepSeek、xAI等，来源为**官方或授权渠道**（最大亮点）。
-- **文档与接入**：高度兼容OpenAI、Anthropic、Google Vertex AI接口，一个Key统一访问所有模型。支持Chat GUI（网页聊天+生图生视频）和API，Dashboard提供详细Token/费用监控+实时质量基准测试，文档和接入体验**优秀**。
-- **计费与性价比**：官方价格为主，活动时有优惠。支持**按量付费+订阅付费**，支持支付宝。**独特保险机制**：输出幻觉/延迟高/性能差时，平台自动补偿（实用加分项）。
-- **总结**：来源正规 + 模型丰富 + 企业级稳定 + 透明度高 + 额外保险机制，**长期使用体验和性价比更优**。特别适合需要多模型统一管理和较高服务可靠性的场景。**推荐指数：★★★★★**（企业/生产环境首选）。
+- **来源**：页面写官方或授权渠道。定价页写 100+ 模型，名称见模型对照，含图像和视频。多提供商切换和边缘加速是他们自己的说法，我没有做长期压测。
+- **接入**：一个 Key 走 OpenAI、Anthropic、Google Vertex。有网页聊天，也能生图、生视频。后台能看 Token 和费用。定价页写可接 Claude Code / Codex。
+- **价格**：Builder 月费 $0 / $20 / $100 / $200，限流 10–15 次/分钟，页上写这档不用于生产。按量另计，充值赠 10% 额度。单价在 [模型列表](https://zenmux.ai/models)。他们写了补偿：输出幻觉、延迟高或效果差。规则以文档为准。
+- **推荐指数：★★★★★**。要一个 Key 管很多模型、又希望来源能对上官方渠道时，我把它放在前面。
 
 ### [crun.ai](https://crun.ai/zh?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)
 ![crun.ai](images/api-web/crun.webp)
-- **规模与稳定性**：统一聚合平台，支持多模态，定位开发者与AI初创公司，适合有规模化使用需求的用户。
-- **模型覆盖与来源**：**100+多模态模型**，包括视频（Veo 3.1、Wan、Seedance等）、图像（Flux、GPT Image 2等）、音频、LLM，来源为多家模型厂商API聚合。
-- **文档与接入**：**高度OpenAI兼容**，一行代码迁移。提供使用监控、日志、调试工具和开发者友好文档，支持Chat GUI和API，接入便利性高。
-- **计费与性价比**：纯按量付费 + Credits积分体系。
-  - 充值示例：¥36（1000积分）、¥360（10,000积分+赠送），更高阶梯赠送更多；
-  - **用量阶梯折扣**：充值越多，credits/$比例越高+模型单价更低（最高可省约12%）；
-  - 新用户有免费额度；宣称比直接对接原厂或竞品**最高节省70%**。
-- **总结**：模型最丰富（尤其多模态）、Credits体系灵活、兼容性强、折扣随用量增加。**适合有一定用量、追求多模型整合和成本优化的用户**。**推荐指数：★★★★☆**。
+- **来源**：多家厂商 API 聚合。视频、图像、3D 的名称见模型对照。
+- **接入**：按 OpenAI 接口，改地址就能迁。有监控、日志和调试，也有网页聊天。
+- **价格**：充值按美元。$5 为 200 积分/$，$50 省 3%（206 积分/$），$500 省 6%（212），$1250 省 12%（224）。站点写过最高省 70%，这是宣传，我没有逐项对过账单。
+- **推荐指数：★★★★☆**。视频、图像调用多的时候更对口。
 
 ### [GalaxisRouter](https://galaxisrouter.com/sign-up?aff=GQEv)
 ![GalaxisRouter](images/api-web/galaxisrouter.jpg)
-- **规模与稳定性**：统一 API 加桌面客户端，Windows 10/11、macOS 12+ 上点一次就能把 Claude Code 和 Codex 配好，个人和要报销的团队都能直接开用。
-- **模型覆盖与来源**：一个 Key 同时调 Claude 和 GPT，兼容 OpenAI / Anthropic。Claude 通道和 Codex 通道各一个折扣，同通道里所有模型折扣相同。
-- **文档与接入**：注册后下载客户端，登录点「一键接入」。Claude Code、Codex，以及两边的桌面版都能开；Cursor、Cline、Roo Code 按页内教程接自定义 API。自己的程序改一行地址即可。
-- **计费与性价比**：1 元充值 = 1 美元额度，按实际用量扣，没有月费，余额用完自动停。微信、支付宝可充，普票、专票、对公转账都能办。每条调用记录模型、输入输出 tokens 和扣费，标价按官方价 × 汇率列出。
-  - Claude 通道 **3 折**
-  - Codex 通道 **0.7 折**
-  - 注册送体验额度
-- **总结**：不用海外信用卡、海外手机号，也不用自己注册 Claude 或 OpenAI 账号。安装、账单和发票收在一处，适合要把 Claude Code 和 Codex 跑起来、并且公司要报销的人。**推荐指数：★★★★☆**。
+- **来源**：一个 Key 调 Claude 和 GPT，兼容 OpenAI / Anthropic。Claude 通道、Codex 通道各一个折扣，同一通道里折扣相同。名称见模型对照。
+- **接入**：Windows 10/11、macOS 12+。下载客户端，登录后点「一键接入」。Claude Code、Codex 和两边的桌面版都能开。Cursor、Cline、Roo Code 按页内教程填自定义 API。自己的程序改一行地址。
+- **价格**：1 元 = 1 美元额度，按用量扣，没有月费，余额用完就停。微信、支付宝可充。2026-12-18 首页汇率 7.30，Claude 通道 **3 折**，Codex 通道 **0.7 折**。注册有体验额度。逐模型价以首页当时的表为准。
+- **发票**：页面写了增值税普票、专票和对公。
+- **推荐指数：★★★★☆**。要跑 Claude Code / Codex，又要用人民币、要发票的人，看这家。
 
 ---
 
-## 六家平台核心对比表
+## 六家对照
 
-| 平台 | 稳定性/来源 | 模型覆盖 | 文档与接入 | 主要计费 | 价格亮点 | 推荐指数 | 最佳场景 |
+| 平台 | 来源 | 模型 | 怎么接 | 计费 | 价格 | 推荐 | 适合 |
 |---|---|---|---|---|---|---|---|
-| 88code.org | 差（号池） | Claude Code | 一般 | 按Token | 宣传极低，实际体验不符 | ★☆☆☆☆ | 短期体验 |
-| reclaude.ai | 一般（号池拼车） | Claude Code | 需客户端，灵活性差 | 订阅拼车/按量 | 拼车越多越便宜，但额度递减 | ★★☆☆☆ | 接受客户端限制的Claude用户 |
-| easyrouter.io | 较好（云厂商合作） | 主流模型 | 较好 | 按Token | 活动期约8.5折 | ★★★☆☆ | 追求稳定+偶尔折扣 |
-| zenmux.ai | **企业级**（官方授权） | **近百模型** | **优秀**（多协议兼容） | 按量+订阅 | 官方价+活动优惠+幻觉保险 | ★★★★★ | **企业/生产环境首选** |
-| crun.ai | 较好（聚合） | **100+多模态** | **优秀**（OpenAI兼容） | Credits阶梯 | 用量阶梯折扣，最高省~70% | ★★★★☆ | 多模态重度用户/Agent开发 |
-| GalaxisRouter | 客户端一键接入，按量计费 | Claude + GPT，含 Claude Code / Codex | 桌面客户端，兼容 OpenAI / Anthropic | 预充值按量，1元=1美元额度 | Claude 通道 3 折，Codex 通道 0.7 折 | ★★★★☆ | 要人民币结算和发票，并用 Claude Code / Codex |
+| 88code.org | 号池，常不可用 | Claude Code、Codex | 截图文档 | 按 Token | 在售三档按量：¥66/$180、¥998/$3200、¥5288/$18000 | ★☆☆☆☆ | 短期试 |
+| reclaude.ai | 号池拼车 | Claude Code 和桌面端 | 必须客户端 | 月套餐 | 两人拼车 ¥800，独享 Max ¥1500，独享 Ultra ¥2800；按量已下线 | ★★★☆☆ | 能接受客户端的 Claude 用户 |
+| easyrouter.io | 云厂商合作 | Claude、GPT、Codex、Gemini、DeepSeek | 建 Key 即用 | 按 Token | gpt-5.1-codex 现价 $1.25 / $10，8.5 折已不在表上 | ★★★☆☆ | 要接近官方价 |
+| zenmux.ai | 页面写官方或授权 | Claude、GPT、Codex、Gemini、DeepSeek | 一个 Key，多协议 | 月费 $0–$200，或按量 | 按量充值赠 10%；模型单价看模型页 | ★★★★★ | 一个 Key 管很多模型 |
+| crun.ai | 多家 API 聚合 | Claude、GPT、Gemini、DeepSeek | OpenAI 接口 | 美元换积分 | $5 起，最高档省 12%；「省 70%」是站方宣传 | ★★★★☆ | 视频、图像多 |
+| GalaxisRouter | 客户端一键接入 | Claude、GPT、Codex | 桌面客户端 | 1 元 = 1 美元额度 | Claude 3.0 折，Codex 0.7 折，页面汇率 7.30 | ★★★★☆ | 人民币结算，还要发票 |
 
-> 注：推荐指数综合模型来源、稳定性、文档接入、长期性价比打分。号池类因风险较高扣分严重。价格为调研时信息，实际以平台最新价格为准。上面六家的打分是本站选型判断，不等于任何第三方监测榜的名次。
+> 星级按来源、接入和当时看到的价格打。号池断得多，星就低。单价以各站页面为准。
+
+## 模型对照（截至 2026-12-18）
+
+| 平台 | Claude | GPT | Codex | Gemini | DeepSeek |
+|---|---|---|---|---|---|
+| 88code | 支持 | 未列出 | 支持 | 未列出 | 未列出 |
+| reclaude | 支持 | 未列出 | 支持 | 未列出 | 未列出 |
+| easyrouter | 支持 | 支持 | 支持 | 支持 | 支持 |
+| zenmux | 支持 | 支持 | 支持 | 支持 | 支持 |
+| crun | 支持 | 支持 | 未列出 | 支持 | 支持 |
+| GalaxisRouter | 支持 | 支持 | 支持 | 未列出 | 未列出 |
+
+上面五列以外，公开目录里还有这些名称：
+
+| 平台 | 其他模型 |
+|---|---|
+| 88code | 无 |
+| reclaude | 无 |
+| easyrouter | Grok、GLM、Kimi、Qwen、Wan、Veo、HappyHorse |
+| zenmux | Flux、Kling、Wan、Seedance、HappyWan、Muse、Nano Banana、Veo |
+| crun | Veo、Wan、Seedance、Kling、PixVerse、MAGI、Tripo、混元、Nano Banana |
+| GalaxisRouter | 无 |
+
+## 价格页和发票（截至 2026-12-18）
+
+单价会变。这张表只写去哪看价、公开页有没有写发票。
+
+| 平台 | 价格页 | 发票 |
+|---|---|---|
+| 88code | 文档包月表和在售接口对不上，金额见上面对照表。<a href="https://docs.88code.org/88code/pricing.html" rel="nofollow">套餐说明</a>标 2025-11-15。以登录后结算页为准。 | 公开页没有发票说明，是否支持不确定。页面上写的售后是 QQ 群或一对一技术支持。 |
+| reclaude | 三档月费见对照表。文档修改于 2026-12-08：<a href="https://docs.reclaude.ai/account/subscription" rel="nofollow">订阅说明</a>。活动以 <a href="https://reclaude.ai/" rel="nofollow">reclaude.ai</a> 套餐页为准。 | 支持。订单详情可申请电子发票，普通发票或专用发票，说明见 <a href="https://docs.reclaude.ai/account/billing" rel="nofollow">账单</a>。另有封号换号质保。 |
+| easyrouter | 模型单价：<a href="https://easyrouter.io/pricing" rel="nofollow">easyrouter.io/pricing</a>。读法见 <a href="https://docs.easyrouter.io/zh/docs/guide/pricing" rel="nofollow">定价文档</a>。 | 支持下载电子发票。已支付订单在控制台「充积分 \| 账单」里下，见 <a href="https://docs.easyrouter.io/zh/docs/guide/billing" rel="nofollow">充值与支付</a>。客服邮箱 `service@easyrouter.io`。 |
+| zenmux | 套餐：<a href="https://zenmux.ai/pricing" rel="nofollow">zenmux.ai/pricing</a>。模型单价：<a href="https://zenmux.ai/models" rel="nofollow">模型列表</a>。 | 文档写明充值或订阅后，可在 Billing 下载 PDF 发票：<a href="https://zenmux.ai/docs/zh/guide/invoice.html" rel="nofollow">下载发票</a>。技术支持 `support@zenmux.ai`，商务 `bd@zenmux.ai`。 |
+| crun | 积分和模型价：<a href="https://crun.ai/zh/pricing" rel="nofollow">crun.ai/zh/pricing</a>。模型目录：<a href="https://crun.ai/zh/models" rel="nofollow">crun.ai/zh/models</a>。 | 公开价格页没有发票说明，是否支持不确定。 |
+| GalaxisRouter | 首页逐模型价，不用登录：<a href="https://galaxisrouter.com/" rel="nofollow">galaxisrouter.com</a>。 | 页面写明可开增值税普通发票和专用发票，也支持对公。在客户端提交，或走页内「商务与开票」。 |
 
 ---
 
-## 第三方 72h 实测：中转查怎么算分
+## 中转查：近 72 小时服务可用性
 
-前面六家怎么评，更多是我自己用下来的判断：来源靠不靠谱、文档好不好接、发票能不能开。还有一块很多人会问——「最近几天到底通不通」——单靠官网截图说不清。国内有个公开榜叫 <a href="https://zhongzhuancha.com/transit" rel="nofollow">中转查</a>，一直在跑定时探针。目录里几百个站，真正进近 72 小时实测的大概三十家上下。它量的就是窗口里能不能打通、首字慢不慢。跑得通不代表钱安全，更不代表上游一定是官方正版。
+上面六家按模型、价格、售后和发票打星。服务可用性不进星级，这一项用 <a href="https://zhongzhuancha.com/transit" rel="nofollow">中转查</a> 的标准：近 72 小时，真实补全请求有没有做完。
 
-口径写在他们 FAQ 和总表里，规则版本是 `zzc-completion-v1`。数字每小时都会跳，你要引用的话，把来源、时间窗口和模型 ID 一起带上。下面按公开说明把算法拆开说。
+![中转查总榜，2026-12-18 打开](images/api-web/zhongzhuancha.png)
 
-### 可用率
+中转查的评估标准：
 
-默认看**近 72 小时**的探针。监测页也能切 24 小时、7 天、30 天。两家站比高下时，窗口得选一样的，不然没意义。
-
-公式就一行：
-
-`可用率 =（正常 + 延迟）÷ 这类实际发出的请求数`
-
-「正常」和「延迟」都算打通。Key 错了、模型不支持，算失败，分母里只记一次。已经标成停用（`retired`）的渠道，不进站点级 72h 可用率，也不进总分和延迟汇总。
-
-页面上写「暂无实测」或「未评分」，意思是这段时间没采到有效样本，**不是 0%**，也别当成挂了。站点综合可用率是当时监测到的模型合在一起算的。你要跑 Claude，就去看 Claude 那一列。别拿 GPT 的 100% 当成 Claude 也稳。
-
-总表大致这么分档：≥99% 当极稳，95%–99% 还行，掉到 95% 以下先翻分模型明细和失败原因，再决定要不要充。
-
-### 总分为什么不是「可用率第一名」
-
-总榜排的是 100 分制综合分，不是谁可用率高谁第一。四项规则对所有站一样，不会因为是自家站或合作站加分：
-
-| 分项 | 满分 | 怎么计 |
-|---|---|---|
-| 近 72h 真实调用可用率 | 70 | 贝叶斯平滑，样本太少不好突然冲顶；窗口里全挂记 0 |
-| 首字响应速度 | 10 | 看首字延迟，按样本量平滑；没有首字数据时，不用整段总耗时顶替 |
-| 实测模型族覆盖 | 10 | 近 72h 里至少打通过的模型家族有几个 |
-| 公开资料透明度 | 10 | 起充、退款、开票、支付、模型目录、域名注册时间，这 6 项公开了几项 |
-
-没采到有效调用样本的站，直接显示未评分。不会被打成 0 分再沉底。
-
-### 7 天 / 30 天那一块
-
-总表下面还有历史综合指数。他们每小时存一张可用率快照，缺了的日期不会事后补造。当前分、周期均分、平均名次、平均可用率、价格指数、评分波动，各自在「有快照」的站里排名，再把已有指标的名次平均一下。缺的项不进分母，也不填零。没快照的站干脆不参与，排在后面。
-
-价格指数大概是：同一模型、同一币种单位下，用「输入 + 输出」单价除以市场中位数，再对这家站有可比按量报价的模型取平均。评分波动就是区间最高分减最低分。只有一张快照时，波动不算。
-
-### 我怎么用这个榜
-
-中转查自己把好几类东西拆开了：资料完整度、单次接口探测、真实调用监测、Bench、公开众测、外部智商雷达。连通成功不等于题目做对，更不等于上游身份核对过。别把这些分数揉成一个「靠谱指数」。
-
-我自己选站时，一般先定要用哪个模型族，打开对应分模型可用率和样本数，不盯总榜第一。可用率好看，还是得核对本站前面说的来源、发票、起充和退款。榜单不管你钱安不安全。
-
-另外，本文写的六家里，不少根本不在它当前的探针集合里。没上榜不等于不能用，只是没有同一套 72h 样本可对。真要充，还是限额 Key 先打几枪。
-
-我 2026 年 12 月中旬看的时候，目录大概 370 多家，近 72h 有样本的约 30 家，其中大约 12 家可用率 ≥99%，全样本加权通过率八成出头。名次以官网实时表为准。
-
-来源：<a href="https://zhongzhuancha.com/transit" rel="nofollow">https://zhongzhuancha.com/transit</a>（CC BY 4.0，注明来源即可）。
+- **可用**：规定时间内返回了完整回答，超时但最后返回了，也算可用。登录失败、模型不支持、请求报错算失败。`可用率 =（按时成功 + 慢但成功）÷ 全部请求`
+- **按模型**：GPT、Claude、Gemini 分开计。同一模型有多条通道时，通过次数相加，再除以请求次数相加。没监测，或一次都没通过，写 N/A。
+- **首字延迟**：单独列，不进可用率。多条通道按各自通过次数加权，四舍五入到毫秒。
+- **众测**：另一项，不并进可用率。有标准答案的题，做对计 1，做对一半计 0.5，再除以已判题数。画图题不计。
+- **排序**：可用率从高到低；相同则请求次数多的在前；再相同按站名。
 
 ---
 
 ## 选型建议（2026年12月）
 
-根据实际需求快速匹配：
-
-| 你的核心需求 | 推荐平台 | 理由 |
+| 你要做什么 | 看哪家 | 原因 |
 |---|---|---|
-| 重度Claude Code，预算极度敏感 | reclaude.ai（短期）或 zenmux | reclaude价格低但有接入限制；zenmux来源正规、稳定、文档好 |
-| 企业/生产环境，需多模型统一+高稳定性 | **zenmux.ai** | 官方授权来源 + 企业级流量能力 + 优秀文档 + 保险机制 |
-| 多模态（视频/图像）重度使用+阶梯折扣 | **crun.ai** | 模型最丰富 + 文档优秀 + Credits灵活 + 阶梯折扣 |
-| 接近官方价+稳定+简单接入 | easyrouter.io | 云厂商合作 + 活动折扣明显 + 按Token灵活 |
-| 要用 Claude Code / Codex，人民币按量付，还要发票 | **GalaxisRouter** | 客户端一键接入，Claude 通道 3 折、Codex 通道 0.7 折，支持普票、专票和对公 |
+| Claude Code，预算很紧，断了能等 | reclaude（短期）或 zenmux | reclaude 必须用客户端，价格低；zenmux 来源写的是官方或授权渠道 |
+| 一个 Key 调很多模型，接到自己的程序 | **zenmux.ai** | 模型多，按量和订阅都有，文档写了补偿 |
+| 视频、图像调用多 | **crun.ai** | 多模态目录长，按积分阶梯计价 |
+| 价格接近官方，接口直接建 Key | easyrouter.io | 云厂商合作渠道，按 Token |
+| Claude Code / Codex，人民币按量，还要发票 | **GalaxisRouter** | 客户端一键接入，Claude 3 折、Codex 0.7 折，页面写了普票、专票和对公 |
 
-**避坑五原则**（强烈建议）：
+{{< warning-box title="下单前我一般先做这几步" level="warning" >}}
 
-1. **优先选官方/授权渠道的聚合平台**（zenmux、crun、easyrouter类）。来源是长期稳定和模型质量的根本保障，也能有效规避数据出境与合规处罚风险（详情参见本站[《API转售三类灰产合规边界解析》](/articles/ai-suanli-tao-li-api-zhuan-shou-hui-chan-falv-fengxian-2026/)）。
-2. 远离长期承诺"1元百万Token""无限额度"且无透明来源的纯号池平台。
-3. **先小额充值实测**：重点验证输出质量是否掉级、Dashboard是否好用、高峰期是否稳定。目标模型若已进中转查监测，我一般会先瞄一眼近 72h 可用率和样本数，再决定充多少。
-4. 重要项目一定要**多平台冗余**（准备2–3个Key），避免单点故障。
-5. 关注活动期价格，但不要只看宣传，要看真实可用性和文档支持。
+1. 来源对得上官方或授权渠道的，优先看 zenmux、crun、easyrouter 这一类。转售的法律边界见 [API 转售的法律风险](/articles/ai-suanli-tao-li-api-zhuan-shou-hui-chan-falv-fengxian-2026/)。
+2. 长期写「1 元百万 Token」「无限额度」、又说不清 Key 从哪来的号池，我不放进生产。
+3. **前期别大量充值。** 先小额充一笔，稳定用一个月，看输出效果和请求成功率，再决定要不要加钱。这个模型如果在中转查里有样本，一个月里也可以对照近 72 小时的通过次数。后台对账顺手看一下。
+4. 重要项目准备 2 到 3 把 Key，一家断了还能切。
+5. 活动价看页面上的截止日期，过期的（比如 easyrouter 写到 2026/5/30 的那档）不要再当现价。不着急的话，可以等常见的大型节假日活动，或者限时秒杀再买。
+
+{{< /warning-box >}}
 
 ---
 
 ## 小结
 
-API中转站是2025–2026年AI从"玩"转向"干活"后必然出现的中间层服务，让更多开发者能低成本、高效率地使用顶级模型。但便利的背后永远伴随着选择风险（更多关于中转站内幕与隐私代价，可参考本站[《中国低价购买Claude Tokens与中转站灰产解析》](/articles/how-to-buy-cheap-claude-tokens-china-transfer-station-2026/)一文）。
+中转站省的是海外卡和网络，换来的是你要自己核对来源、单价和发票。号池和日志被留用的情况，见 [低价 Claude Token](/articles/how-to-buy-cheap-claude-tokens-china-transfer-station-2026/)。
 
-**选对平台 = 省钱 + 省心 + 少踩坑；选错 = 白花钱还影响业务。**
-
-核心建议：从模型来源（官方/授权优先）、稳定性、文档接入便利性、真实性价比四个维度综合判断。**[zenmux.ai](https://zenmux.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)** 和 **[crun.ai](https://crun.ai/zh?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)** 适合大多数需要稳定 API 调用的开发者。要把 Claude Code、Codex 配好，并用人民币按量付、开发票的，看 **[GalaxisRouter](https://galaxisrouter.com/sign-up?aff=GQEv)**。已经进监测集合的站，再对照 <a href="https://zhongzhuancha.com/transit" rel="nofollow">中转查</a> 近 72h 可用率，比只盯折数靠谱。
-
-## 官方参考
-
-1. <a href="https://zhongzhuancha.com/transit" rel="nofollow">中转查 · API 中转站推荐（近 72 小时实测）</a>
-2. <a href="https://zhongzhuancha.com/transit/table" rel="nofollow">中转查 · 实时可用率总表与排名计算口径</a>
-3. <a href="https://zhongzhuancha.com/faq" rel="nofollow">中转查 · 常见问题（总评分与可用率定义）</a>
+一个 Key 调很多模型，我先看 [zenmux.ai](https://zenmux.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)。视频和图像多，看 [crun.ai](https://crun.ai/zh?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026)。Claude Code、Codex 要用人民币和发票，看 [GalaxisRouter](https://galaxisrouter.com/sign-up?aff=GQEv)。已经在监测里的站，再打开 <a href="https://zhongzhuancha.com/transit" rel="nofollow">中转查</a> 看近 72 小时服务可用性，别只看宣传折扣。

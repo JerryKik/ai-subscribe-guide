@@ -25,24 +25,24 @@ Use this reference when creating a new post, rewriting an existing one, expandin
    - `updatedDate`: every blog edit must sync `updatedDate` to today's date (`YYYY-MM-DD`)
    - If the post includes explicit freshness dates (`as of`, `last checked on`, `截至`, `最后核对日期`), sync those markers to the current verification date in every edited language file.
    - Keep `title`/`headline` semantically aligned with the same core keyword so the search promise and page promise match.
-4. Outline before drafting.
-   - Decide the article argument/order first.
+4. Lock the judgment before the outline (see blog-seo-content-create).
+   - For zh-cn: write the opening judgment / experience hook first; then shape `h2` around what that judgment needs.
    - Aim for a clear `h1 -> h2 -> h3` shape, but only add `h3` where true substructure exists.
    - If numbered headings help, number by real structure rather than cosmetic sequencing.
-5. Write or rewrite freely.
-   - Preserve facts and user intent.
+   - Do not start from a generic “SEO outline” and fill sections.
+5. Write or rewrite freely under E-E-A-T + CN reading habits.
+   - Preserve facts and user intent; show Experience / Expertise; keep Trust highest.
    - Improve flow, transitions, and section boundaries when the original structure is weak.
-   - Apply `language-clarity.md` for sentence-level fluency and ambiguity checks in the target language.
+   - Apply `language-clarity.md` and [eeat-cn-writing.md](../../blog-seo-content-create/references/eeat-cn-writing.md).
 6. If the article contains commands, links, pricing, versions, or operational steps, verify them.
-   - Google-facing baseline: write for an intended audience first, not for search-engine-first filler.
-   - Make the first screen explicit about what problem is solved, for whom, and what readers can do after finishing.
+   - Google helpful-content baseline: audience first, not search-engine-first filler.
+   - Make the first screen explicit about what problem is solved, for whom, the main conclusion, and what readers can do after finishing.
    - External links should default to `rel="nofollow"`.
    - If you write raw HTML anchors instead of Markdown links, keep `rel="nofollow"` explicit.
    - Prefer descriptive anchor text over generic text like "click here".
    - If adding images, ensure they use meaningful alt text and are near relevant paragraph context.
-   - If the post includes reference links, add a final reference section that lists those references:
-     - non-Chinese: `## References`
-     - Chinese: `## 官方参考`
+   - 价、模型、发票、汇率必须能点到这次打开的该站页面，并写核对日。过期活动标「已过期」或删掉，不用旧稿里的数字。
+   - 链接放在对应段落。正文已经出现过的 URL 不再单列「官方参考」。
 7. Build and inspect.
    - Run `npm run sync:updated-date` after blog edits.
    - If explicit freshness dates exist in the post, verify those date strings were updated consistently in all edited language variants.
@@ -65,7 +65,8 @@ Use this reference when creating a new post, rewriting an existing one, expandin
 ## Output quality bar
 
 - Commands should be copyable and verified.
-- The intro tells the reader what problem the post solves and who it is for.
+- The intro tells the reader what problem the post solves, who it is for, and (for zh-cn) the main judgment up front.
 - The conclusion closes the loop; it does not restate the entire article.
 - Avoid padding text or topic stuffing that does not help the target reader complete a task.
+- E-E-A-T checklist pass required before calling the draft done: [eeat-cn-writing.md](../../blog-seo-content-create/references/eeat-cn-writing.md).
 - Writing voice and structure: see [blog-seo-content-create](../../blog-seo-content-create/SKILL.md).

@@ -1,13 +1,22 @@
 ---
 name: blog-seo-keyword-select
-description: SEO keyword research for blog content — core keyword selection, long-tail expansion, and density calculation. Use for "what to write to cover search intent," "how to expand a seed term into a topic cluster," "validate real demand with search and trends." Not for site-wide technical audits (see seo-audit). Hugo workflow see generate-blog-workflow.
+description: >
+  SEO keyword research for blog content — core keyword selection, long-tail expansion,
+  and density calculation. Default region/language is China Chinese (zh-cn). Use for
+  "what to write to cover search intent," cluster expansion, demand validation. Not for
+  site-wide technical audits. Hugo workflow → generate-blog-workflow; writing →
+  blog-seo-content-create.
 metadata:
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # blog-seo-keyword-select
 
 This skill defines **single-article keyword research** and density calculation. It pairs with [generate-blog-workflow](../generate-blog-workflow/SKILL.md) for file and frontmatter rules.
+
+**Default market:** 中国地区中文搜索与表达（`geo=CN`，问法偏百度/微信/知乎/小红书口语）。英文关键词研究仅在用户明确要求 `.en` / 海外意图时切换。
+
+选词服务于**以用户为中心**的一篇文，不服务于「用词堆满一篇」。写作质量与 E-E-A-T 见 [blog-seo-content-create](../blog-seo-content-create/SKILL.md)。
 
 ---
 
@@ -29,87 +38,101 @@ This skill defines **single-article keyword research** and density calculation. 
 ### 1. Clarify intent and audience
 
 Pick one: informational / comparison / tutorial / opinion.
-Note primary language and region — affects Trends `geo` parameter and natural phrasing choices.
+
+锁定：
+
+- **语言**：默认 `zh-cn`
+- **地区**：默认中国（影响 Trends `geo`、口语问法、竞品名）
+- **读者处境**：例如「要付订阅却怕区不对」「想确认是不是 Sora 替代」——问法要比产品名 alone 更具体
 
 ### 2. Seed term and core keyword (1–3 terms)
 
-- Core keyword: tightly bound to the page's single topic; should appear in `title` / `headline` and the opening paragraph (exact placement rules: [seo_frontmatter.md](../generate-blog-workflow/references/seo_frontmatter.md)).
+- Core keyword: tightly bound to the page's single topic; should appear in `title` / `headline` and the opening paragraph (exact placement: [seo_frontmatter.md](../generate-blog-workflow/references/seo_frontmatter.md)).
+- Prefer **中国用户会搜的词**：含场景、对比、避坑、价格、地区；少用英文 SEO 腔直译（如硬凑「complete guide」式中文）。
 - Avoid picking an overly broad term and forcing a long article around it unless the structure genuinely covers the sub-intents.
 
 ### 3. Long-tail and topic cluster
 
-- Expand the core term into **question phrases, comparison phrases, and scenario phrases** (e.g. `vs`, `how to`, `best for`, `worth it`).
-- Prefer long-tails during writing — they are more specific, carry clearer intent, and naturally pull in the core keyword and LSI variants.
-- Each long-tail maps to **one independently answerable H2 or section** — do not stack terms without content behind them.
+- Expand into **疑问句、对比句、场景句**（怎么用 / 和 X 区别 / 值不值 / 会不会封号 / 哪个入口）。
+- Prefer long-tails during planning — clearer intent; naturally pull core + related entities.
+- Each long-tail maps to **one independently answerable H2 or section** — no floating keywords.
+- H2 用中国读者口语，不用「深度解析某某的全面指南」模板壳。
 
-### 4. Sample real discussion with search operators
+### 4. Sample real discussion (natural phrasing)
 
-Replace the quoted topic and date as needed.
+Replace the quoted topic and date as needed. Goal: **真实问法与异议**，不是复制帖文。
 
-**Reddit (community pain points and natural phrasing)**
+**中文社区（优先）**
+
+```
+site:zhihu.com "你的种子词或核心短语"
+site:xiaohongshu.com "你的种子词或核心短语"
+```
+
+也可用站内搜索/热议标题，提取：用户原话里的担心、对比对象、失败场景。
+
+**英文社区（仅海外/英文稿需要时）**
+
 ```
 site:reddit.com "your seed term or core phrase" after:2026-01-01
-```
-
-**X / Twitter (short discussions and trending phrasing)**
-```
 site:x.com "your seed term or core phrase" after:2026-01-01
 ```
 
 - Roll `after:YYYY-MM-DD` forward with your research cycle.
-- Goal: extract **natural question phrasing**, objections, and real scenarios to inform headings and H2s — not to copy posts.
 
-### 5. Google Trends (relative demand and related queries)
+### 5. Google Trends（相对热度）
 
-Open in browser (replace `q=` and `geo=` as needed):
+中文默认：
 
-`https://trends.google.com/explore?geo=US&date=today%203-m&q=YOUR_TERM`
+`https://trends.google.com/explore?geo=CN&date=today%203-m&q=YOUR_TERM`
 
-- Compare 2–5 candidate core terms or phrasing variants.
-- Check **Related queries** to expand long-tail list. Note: Trends shows **relative interest**, not absolute search volume.
+英文/海外再改 `geo=US`（或目标国）。
+
+- Compare 2–5 candidate phrasings.
+- Check **Related queries** for long-tails. Trends = **relative interest**, not absolute volume.
 
 ### 6. Align with the article draft
 
-- Every core term and long-tail in the deliverable should map to a **planned section or paragraph** in the article — no floating keywords.
-- After writing, hand frontmatter and structure compliance to [blog-seo-content-check](../blog-seo-content-check/SKILL.md).
+- Every core term and long-tail in the deliverable maps to a **planned section or paragraph** — no orphan keywords.
+- After writing, density is a **verification**, not a writing-time target. Hand TD/structure to [blog-seo-content-check](../blog-seo-content-check/SKILL.md).
 
 ---
 
 ## Keyword density: formula and post-draft check
 
-Write the full article first in a natural voice. Density is a **post-draft verification tool**, not a target to hit while writing.
+Write the full article first in a natural voice（中文口语、结论先行）. Density is post-draft only.
 
 **Formula**
 ```
 keyword density (%) = (keyword count ÷ total word count) × 100
 ```
 
+中文可用「字」或分词后的词计；同一篇文章内口径一致即可。更重要的是**朗读是否像人在说话**。
+
 **Reference ranges (primary keyword)**
 
 | Density | Assessment |
 |---------|------------|
 | ~0.5–2% | Typically natural |
-| ~2–3% | Borderline — read aloud to check |
-| >3% | Usually feels forced; review the most concentrated paragraphs |
+| ~2–3% | Borderline — read aloud |
+| >3% | Usually forced; fix densest paragraphs first |
 
-These are directional, not hard thresholds. Reading the article aloud is the real test.
-
-**Post-draft check steps**
+**Post-draft check**
 
 1. Write completely, then count.
-2. If clearly above ~3%, fix the most concentrated paragraphs first: swap synonyms, add a concrete example.
-3. Read aloud: does it sound like you're sharing something useful? If yes, density is fine.
+2. If clearly above ~3%, rewrite densest spots: synonym, example, or cut repetition.
+3. Read aloud: still useful to a friend? If yes, density is fine.
 
-**For a ~2000-word article**: the primary keyword appearing 20–35 times (~1–1.75%) alongside generous use of related terms and LSI variants is a reasonable baseline.
+**~2000 汉字量级**：主词出现次数以自然重复为准；宁少勿堆。旧版「20–35 次」不作为中文硬指标。
 
 ---
 
 ## Deliverable (for writer / next skill)
 
-- **Core keyword(s)** (1–3) + **one-line positioning** (what problem this article solves)
-- **Long-tail list** (each mapped to a planned H2 or FAQ entry)
-- **Research evidence summary**: patterns and natural phrasing extracted from Reddit/X — not raw copy-pastes
-- (Optional) **Planned placement notes**: which long-tails go into H2s, where the primary keyword appears most (title / opening / scenario sections)
+- **Core keyword(s)** (1–3) + **one-line positioning**（解决谁的什么问题）
+- **Long-tail list**（每条映射到计划中的 H2 或 FAQ）
+- **Research evidence summary**：从中文社区/Trends 抽出的问法与异议 — 不是原文粘贴
+- （可选）**YMYL 标记**：若涉及金钱/账号/安全，提醒写作 skill 提高 Trust 要求
 
 ---
 
@@ -117,6 +140,6 @@ These are directional, not hard thresholds. Reading the article aloud is the rea
 
 | Skill | Purpose |
 |-------|---------|
-| [generate-blog-workflow](../generate-blog-workflow/SKILL.md) | File naming, multilingual, translationKey, reference section rules |
-| [blog-seo-content-create](../blog-seo-content-create/SKILL.md) | Writing voice, structure, and perspective |
+| [generate-blog-workflow](../generate-blog-workflow/SKILL.md) | File naming, multilingual, translationKey, reference section |
+| [blog-seo-content-create](../blog-seo-content-create/SKILL.md) | Voice, structure, E-E-A-T, CN reading habits |
 | [blog-seo-content-check](../blog-seo-content-check/SKILL.md) | Post-draft TD, density, and script checks |
