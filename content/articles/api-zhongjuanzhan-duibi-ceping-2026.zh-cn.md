@@ -48,7 +48,7 @@ OpenAI、Claude 的官方域名在国内经常打不开，官方又多半只收�
 
 ## Claude Code垂直平台测评（号池类）
 
-这两家主要给重度用 Claude Code 的人，靠共享 Max/Pro 额度或号池把价格压低。共享账号的限制和风控，可以对照 [ChatGPT Plus 共享和合租](/articles/chatgpt-plus-shared-account-risks-limits-guide-2026/)。号池在官方收紧风控时容易断，Anthropic 加上身份和活体验证之后更明显，见 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/)。
+这两家主要给重度用 Claude Code 的人，靠共享 Max/Pro 额度或号池把价格压低。共享账号的限制和风控，可以对照 [ChatGPT Plus 共享和合租](/articles/chatgpt-plus-shared-account-risks-limits-guide-2026/)。号池在官方收紧风控时容易断，Anthropic 加上身份和活体验证之后更明显，见 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/) 和 [Claude 封号红线](/articles/claude-ban-rules-sharing-region-verification-resale-2026/)。想继续用官方 Claude 网页和 Claude Code、不想走中转的，可以看 [ClaudeYes](/categories/工具/)：它卖的是住宅线路，登录的是你自己的账号。
 
 ### <a href="https://www.88code.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026" rel="nofollow">88code.org</a>
 ![88code.org](images/api-web/88-code.webp)

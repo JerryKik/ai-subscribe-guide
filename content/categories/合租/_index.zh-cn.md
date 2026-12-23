@@ -55,7 +55,7 @@ showDateUpdated: true
 - 下单后自动或半自动发货
 - 提供翻车赔付、账号替换等售后
 
-同时也要明确：这类模式通常**不符合原平台 ToS**，存在封号、风控、地区限制等不确定性。建议优先选择有 ICP 备案、运营时间更久、用户规模更大的平台，并先月付测试。
+同时也要明确：这类模式通常**不符合原平台 ToS**，存在封号、风控、地区限制等不确定性。建议优先选择有 ICP 备案、运营时间更久、用户规模更大的平台，并先月付测试。Claude 合租、共享和 KYC 的官方边界，见 [Claude 封号红线](/articles/claude-ban-rules-sharing-region-verification-resale-2026/) 和 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/)。
 
 ## 2026 主流平台快速介绍
 

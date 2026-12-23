@@ -21,7 +21,7 @@ showDateUpdated: true
 
 先说结论：按当前汇率估算，尼日利亚区 Claude Pro 月费约在 **65-70 元**区间，Max 5x 和 Max 20x 也明显低于美区。你在动手前，建议先去 [Appark Claude 全球比价页](https://appark.ai/en/cheapest-price/claude?source=ai-subscribe-guide) 看实时价格，再决定是否操作。
 
-> 风险前置：本文不是“包成功”教程。任何跨区订阅都有风控和资金风险，你需要先评估收益与风险，再决定是否尝试。
+> 风险前置：本文不是“包成功”教程。任何跨区订阅都有风控和资金风险，你需要先评估收益与风险，再决定是否尝试。官方红线见 [Claude 封号红线](/articles/claude-ban-rules-sharing-region-verification-resale-2026/)，身份核验见 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/)。
 
 如果你当前的目标是“在尽量可控的前提下，把 Claude 订阅成本压到长期可接受区间”，这套方法值得看完；如果你只接受一次操作就立刻 100% 成功，或者不愿意处理账号养号、充值节奏、客服申诉等细节，那这条路线并不适合你。本文会把每一步需要做什么、为什么这么做、哪里最容易翻车讲清楚，方便你在动手前先做取舍。
 

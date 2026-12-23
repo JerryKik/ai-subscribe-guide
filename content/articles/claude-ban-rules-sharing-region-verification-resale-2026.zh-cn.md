@@ -31,7 +31,7 @@ Claude 官方写得最严、也最硬的，不是某一条特殊封号代码，�
 
 消费条款第 2 节禁止共享登录信息、API key，或把账号提供给任何人。可立即终止，违约不退款，账号活动由持有人负责。
 
-合租、拼车、把成品号卖给别人登录，都踩这条。车上任何一个人触发问题，整号都可能没；申诉入口通常也在账号持有人手里。
+合租、拼车、把成品号卖给别人登录，都踩这条。车上任何一个人触发问题，整号都可能没；申诉入口通常也在账号持有人手里。合租平台和售后怎么挑，见本站 [合租分类](/categories/合租/)。
 
 ## 二、不支持地区，以及为他人提供违规地区访问
 
@@ -55,7 +55,7 @@ Claude 官方写得最严、也最硬的，不是某一条特殊封号代码，�
 
 消费条款早已禁止转售服务。Claude Code 的<a href="https://code.claude.com/docs/en/legal-and-compliance" rel="nofollow">合规文档</a>写明：不得让第三方用 Free / Pro / Max / Ultra 凭据代发请求，也不得中转会话 token。**11 月 12 日**起的使用政策会把这条写得更具体。
 
-官方可以警告、限流、暂停或终止。市场上说的「包赔」没有官方承诺。把消费订阅转成 API 再分发、号池中转、代打请求，都属于高风险路径。
+官方可以警告、限流、暂停或终止。市场上说的「包赔」没有官方承诺。把消费订阅转成 API 再分发、号池中转、代打请求，都属于高风险路径。各家中转站的模型、价格和发票，见 [七家 API 中转站对比](/articles/api-zhongjuanzhan-duibi-ceping-2026/)。
 
 ## 五、绕过封禁、开多号规避
 
@@ -65,7 +65,7 @@ Claude 官方写得最严、也最硬的，不是某一条特殊封号代码，�
 
 禁止使用被盗或未经授权的支付方式，以及逃费。可终止且可能不退款。
 
-Anthropic 没有像 OpenAI 那样单独公布「同一张卡或同一设备的付费订阅上限」。支付风控照样可能存在，只是没有单独成文。OpenAI 那侧的限制，可对照本站 [ChatGPT Plus 共享与订阅风险](/articles/chatgpt-plus-shared-account-risks-limits-guide-2026/)。
+Anthropic 没有像 OpenAI 那样单独公布「同一张卡或同一设备的付费订阅上限」。支付风控照样可能存在，只是没有单独成文。OpenAI 那侧的限制，可对照本站 [ChatGPT Plus 共享与订阅风险](/articles/chatgpt-plus-shared-account-risks-limits-guide-2026/)。跨区商店订阅见 [Claude Pro 尼日利亚区订阅](/articles/claude-pro-nigeria-apple-id-subscribe-guide-2026/)，常见支付路径见 [支付分类](/categories/支付/)。
 
 ## 七、严重内容违规，以及未成年人账号
 
