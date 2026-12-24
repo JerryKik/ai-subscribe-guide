@@ -115,6 +115,18 @@
               </div>
             {{ end }}
           </div>
+          {{ if eq $paginator.PageNumber 1 }}
+            {{ with resources.Get "images/signaldig-christmas-ad-cover.png" }}
+              <aside class="homepage-ad" aria-label="SignalDig 广告">
+                <img
+                  class="nozoom"
+                  src="{{ .RelPermalink }}"
+                  width="{{ .Width }}"
+                  height="{{ .Height }}"
+                  alt="SignalDig 给 AI Agent 提供可回查的 SEO 和社媒数据">
+              </aside>
+            {{ end }}
+          {{ end }}
           {{ if not $disableHeroImageFilter }}
             <section class="prose prose-invert w-full">{{ .Content }}</section>
           {{ else }}

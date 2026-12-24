@@ -531,3 +531,16 @@ html.dark .copy-code {
   opacity: 1;
   transform: translate(-50%, 0);
 }
+
+.homepage-ad {
+  width: min(100%, 24rem);
+  margin: 0 auto 2rem;
+}
+
+.homepage-ad img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0.75rem;
+}
