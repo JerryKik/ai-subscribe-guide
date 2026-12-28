@@ -97,6 +97,7 @@ Load only the files relevant to the current task.
 ### External links
 - Default to `rel="nofollow"`
 - Use descriptive anchor text; avoid "click here"
+- UTM 参数（推荐/合作外链）：`utm_source=jerrykik.github.io`（只写域名，不带路径）、`utm_medium=referral`、`utm_campaign=<文章 slug>`（分类页用拼音，如 `hezu`、`gongju`）；同页多处同一链接要区分位置时加 `utm_content=pos-top-01` 这类值。已有 `ref` / `aff` / `invite` 邀请码的链接保留原参数
 
 ---
 
