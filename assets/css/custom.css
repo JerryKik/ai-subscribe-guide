@@ -537,3 +537,25 @@ html.dark .copy-code {
   opacity: 1;
   transform: translate(-50%, 0);
 }
+
+/* Portrait Muse selfie cover: show the full prompt on the article hero */
+img.single_hero_round[src*="muse-upload-a-verification-selfie-cover"] {
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+}
+
+/* List cards: keep the portrait prompt fully visible instead of cropping Continue */
+.thumbnail_card:has(img[src*="muse-upload-a-verification-selfie-cover"]),
+.thumbnail_card_related:has(img[src*="muse-upload-a-verification-selfie-cover"]),
+.thumbnail:has(img[src*="muse-upload-a-verification-selfie-cover"]) {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 867 / 1024;
+}
+
+img[src*="muse-upload-a-verification-selfie-cover"] {
+  object-fit: contain;
+  object-position: top center;
+}
