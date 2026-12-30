@@ -3,8 +3,8 @@ title: "合租"
 description: "整理 2026 年主流订阅合租平台最新信息，覆盖 Netflix、Disney+、YouTube Premium、Spotify、ChatGPT Plus、Claude、Gemini Pro 等服务，从价格、稳定性、售后和合规风险四个维度给出可执行的选购建议。"
 layout: single
 date: 2026-04-10
-lastmod: 2026-11-12
-updatedDate: 2026-11-12
+lastmod: 2026-12-30
+updatedDate: 2026-12-30
 summary: "面向新手和长期用户的合租平台对比：先看模式，再按目标筛选平台，最后用避坑清单降低翻车风险。"
 tags: ["合租平台", "Netflix合租", "ChatGPT Plus共享", "订阅共享"]
 categories: ["合租"]
@@ -13,22 +13,22 @@ showReadingTime: true
 showDateUpdated: true
 ---
 
-本分类聚焦账号合租、拼车与订阅共享；以下为完整对比与选购要点（原独立文章已并入本页）。
+在 AI 合租平台看见“AI 拼车”时，先问清楚交付的是一组共用密码、一个成员邀请，还是给你本人的账号充值。三种商品都可能写着“一个月”，能否保留聊天记录、谁能重置密码却有很大差别。下文部分链接含推广参数。
 
 {{< warning-box title="合规与风控提醒（先看）" level="danger" >}}
-这类共享模式通常不符合原平台 ToS，存在封号、二验、地区限制、车位回收等风险。  
-建议优先选有 ICP 备案、运营时间长、售后公开的平台，并先月付测试 1-2 个周期。
+共用登录凭据可能违反平台条款，还要考虑二次验证、地区限制和车位被收回的风险。
+ICP 备案可以帮助核对经营主体，无法证明售后质量。付款前保存商品页、订单和退款约定。
 {{< /warning-box >}}
 
-{{< warning-box title="EZsub 当前优惠码：XK135M" level="promo" >}}
-**[EZsub](https://ezsubaetn.ezsub.com/)** — ChatGPT、Claude、Gemini AI 订阅 / 额度稳定充值！新用户 ChatGPT Plus **139 元起**。
+{{< warning-box title="EZsub 优惠码与促销码：XK135M（历史实测）" level="promo" >}}
+**[EZsub](https://ezsubaetn.ezsub.com/)** 旧活动曾标注 ChatGPT Plus 新用户 139 元起。下方为另一笔有结算记录的订单。
 
 结算时填写优惠码 {{< copy-code "XK135M" >}}，系统提示「有效的优惠码」即生效。2026-11-10 实测：原价 **¥149.00** 的订单，优惠 **-¥11.92**，实付 **¥137.08**。
 
-实际折扣以结算页显示为准。
+上述金额来自 11 月的订单，12 月 30 日未重新下单。请以结算页实际减免为准。
 {{< /warning-box >}}
 
-{{< warning-box title="账号星球当前促销码：DEZC6A" level="promo" >}}
+{{< warning-box title="账号星球促销码：DEZC6A（有效性待核）" level="promo" >}}
 **[账号星球](https://accdcep.acceboy.com/)** — 更偏独立账号购买与批发。
 
 结算时填写促销码 {{< copy-code "DEZC6A" >}}。实际折扣以结算页显示为准。
@@ -44,71 +44,114 @@ showDateUpdated: true
 
 {{< compare-table leftTitle="追求最低价" rightTitle="追求长期稳定" leftPros="优先看促销价|可接受偶发换号|适合轻度与短期需求" rightPros="优先看运营年限与备案|重视售后承诺与赔付|适合流媒体+AI长期使用" >}}
 
-## 先看核心模式（2026 仍未变）
+## 先看核心模式（2026 年合租与拼车） {#先看核心模式2026-仍未变}
 
-这类平台普遍通过官方家庭计划或批量账号拆分“车位”出售。  
-用户通常以官方价格约 `1/4 ~ 1/10` 的成本，获取 Netflix、Disney+、YouTube Premium、Spotify、HBO Max，以及 ChatGPT Plus、Claude、Gemini Pro、Midjourney 等服务。
+| 商品说明 | 交付后如何使用 | 容易忽略的限制 |
+| --- | --- | --- |
+| 多人共用一个账号 | 多人使用同一组凭据 | 聊天记录和额度可能互相影响，控制邮箱的人可能重置密码 |
+| 家庭成员或团队席位 | 用自己的账号接受邀请 | 成员资格由具体方案决定，管理员可能移除成员 |
+| 独享成品号 | 商家交付一套账号 | “独享”没有说明谁控制找回邮箱和验证方式 |
+| 本人账号充值 | 继续登录自己的账号 | 需要确认充值周期、续费责任和对方要求的权限 |
 
-常见体验包括：
+## 官方允许哪些共享方式
 
-- 支持支付宝付款
-- 下单后自动或半自动发货
-- 提供翻车赔付、账号替换等售后
+核对日期为 2026 年 12 月 30 日。不同服务对“家庭”和“成员”的定义各有要求。
 
-同时也要明确：这类模式通常**不符合原平台 ToS**，存在封号、风控、地区限制等不确定性。建议优先选择有 ICP 备案、运营时间更久、用户规模更大的平台，并先月付测试。Claude 合租、共享和 KYC 的官方边界，见 [Claude 封号红线](/articles/claude-ban-rules-sharing-region-verification-resale-2026/) 和 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/)。
+- <a href="https://openai.com/policies/terms-of-use/" rel="nofollow">ChatGPT 个人账号</a>禁止共享凭据或将账号交给他人使用。<a href="https://www.anthropic.com/legal/consumer-terms" rel="nofollow">Claude 消费者条款</a>也禁止共享账号。商家把一份个人订阅拆成几份出售，不能改变这些限制。
+- <a href="https://help.netflix.com/en/node/123277" rel="nofollow">Netflix</a>要求家庭以外的使用者自行注册，或通过符合条件的套餐加入额外成员。部分套餐不支持额外成员。
+- <a href="https://support.spotify.com/sg-en/article/family-plan/" rel="nofollow">Spotify Premium Family</a>要求成员与方案管理员同住。能收到邀请并不足以证明符合地址要求。
 
-## 2026 主流平台快速介绍
+比较 Netflix、Disney+、YouTube Premium、Spotify、HBO Max 或 ChatGPT Plus、Claude、Gemini Pro、Midjourney 时，要把服务期限和使用人数放在一起看。共享车位的单人价格无法直接与独立账号比较。
 
-- **[EZsub](https://ezsubaetn.ezsub.com/)**：ChatGPT、Claude、Gemini AI 订阅 / 额度稳定充值！新用户 ChatGPT Plus **139 元起**，当前优惠码：{{< copy-code "XK135M" >}}。ChatGPT 支持自助充值到自己账号，不用提供密码；同时覆盖 Netflix、YouTube Premium、Spotify 等流媒体，支持支付宝、微信付款。
-- **[FamilyPro](https://familypro.io/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=hezu&utm_content=pos-middle-01&invite=067a0d99&promo=qyyx)**：强调售后质保，支持退款与替换承诺较强，品类覆盖广（流媒体 + AI + 办公工具），支持多种支付，信用卡，加密货币，支付宝，微信。
-- **[银河录像局](https://nf.video/K2wPi)**：流媒体 + AI 覆盖完整，售后能力强，适合长期重度用户。
-- **[ihezu（奈飞小铺 / 爱合租）](https://ihezu.ink/H7wrGz)**：运营时间长，主打奈飞拼车，短租与自发车机制灵活，小众服务品类相对丰富。
-- **[星际放映厅](https://naifeistation.com/)**：自动化交付 + 独立车位路线，流媒体与 AI 配置均衡。
-- **[环球巴士](https://universalbus.cn/?s=WCMUWowiQ6)**：老牌且价格竞争力突出，流媒体品类多，常见活动价偏低。
-- **[飞行派](https://spotifyzc.com/?incode=QHkrSQ)**：界面和流程偏新手友好，月付门槛低，适合先试后续费。
-- **[账号星球](https://accdcep.acceboy.com/)**：更偏独立账号购买与批发，不是典型合租。当前促销码：{{< copy-code "DEZC6A" >}}。
-- **[蜜糖商店（MetShop）](https://metshop.cn?referrerUserNo=MTUN9LBCURAJ)**：主推 Netflix、Spotify、Hulu、YouTube 等流媒体服务。
-- **[银河拼车](https://galaxyshare.top/?ref=JWWQBW)**：专做 ChatGPT Plus，提供多人共享和独享两种方案（和上面的银河录像局不是同一家）。
-- **[云端小铺](https://ycloudshop.com/r/7hnt)**：主打 AI 工具，覆盖 ChatGPT、Claude、Gemini、Grok、Cursor 等账号与会员充值，自助下单，按商品自动发货或人工处理。
-- **[声田合租](https://hezu.life?from=10609)**：专做 Spotify 合租 / 拼车，会员方案可选，适合只想听歌的用户。
-- **[GamsGo](https://www.gamsgo.com/zh/)**：国际化平台，品类覆盖广（流媒体 + AI + 办公工具），交付速度快，适合跨区和英文环境用户。
+订单页还要核对三件事。
+
+- 支付宝或微信收款方与售后主体是否一致？
+- 下单后自动发货、人工处理还是等车位凑齐？
+- 所谓“翻车赔付”是补时、替换账号，还是退还剩余费用？
+
+关于 Claude 合租、共享和 KYC 的具体限制，见 [Claude 封号红线](/articles/claude-ban-rules-sharing-region-verification-resale-2026/) 和 [Claude 实名验证](/articles/claude-identity-verification-openai-assist-analysis-2026/)。
+
+## 2026 主流平台快速介绍 {#2026-主流平台快速介绍}
+
+以下沿用历史收录的品类。未核实当前库存、交付和退款的商家仅保留查询入口，不能据此判断在售或停运。
+
+- **[EZsub](https://ezsubaetn.ezsub.com/)**：ChatGPT、Claude、Gemini。本人账号充值与合租要分开看。历史优惠码 {{< copy-code "XK135M" >}}。
+- **[FamilyPro](https://familypro.io/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=hezu&utm_content=pos-middle-01&invite=067a0d99&promo=qyyx)**：有共享和本人账号充值介绍，确认退款与替换范围。
+- **[银河录像局](https://nf.video/K2wPi)**：流媒体与 AI 工具订阅，核对车位与续费条件。
+- **[ihezu（奈飞小铺 / 爱合租）](https://ihezu.ink/H7wrGz)**：历史收录奈飞拼车、短租和自发车，本次未确认库存。
+- **[星际放映厅](https://naifeistation.com/)**：有 ChatGPT Plus 本人账号代充商品，核对服务时长。
+- **[环球巴士](https://universalbus.cn/?s=WCMUWowiQ6)**：曾列出流媒体和 Plus 充值，活动价需重新确认。
+- **[飞行派](https://spotifyzc.com/?incode=QHkrSQ)**：原链接跳转到新域名，先核实页面主体和月付条件。
+- **[账号星球](https://accdcep.acceboy.com/)**：历史收录独立账号购买与批发。促销码 {{< copy-code "DEZC6A" >}} 本次未验证。
+- **[蜜糖商店（MetShop）](https://metshop.cn?referrerUserNo=MTUN9LBCURAJ)**：首页介绍 Netflix 和 YouTube 会员合租。
+- **[银河拼车](https://galaxyshare.top/?ref=JWWQBW)**：列出 ChatGPT Plus 多人共享方案，与银河录像局不同。
+- **[云端小铺](https://ycloudshop.com/r/7hnt)**：列出 ChatGPT、Claude、Gemini、Grok 等分类，按具体商品确认交付。
+- **[声田合租](https://hezu.life?from=10609)**：除 Spotify 外也列出视频和 AI 会员。
+- **[GamsGo](https://www.gamsgo.com/zh/)**：提供流媒体订阅和 AI 个人账号充值说明，留意页面币种。
 
 ## 平台对比一览（2026）
 
-| 平台           | 主要优势                    | 主要劣势                                                       | 适合人群                   | 稳定/售后 |
+| 平台 | 主要商品或历史收录方向 | 需要核对的限制 | 适合比较的需求 | 售后要问什么 |
 | -------------- | --------------------------- | -------------------------------------------------------------- | -------------------------- | --------- |
-| **EZsub**      | AI 充值全、ChatGPT 自助充值不交密码、支付宝/微信 | Claude 充值后官方会触发 KYC，需自己过验证 | ChatGPT / Claude / Gemini 充值 | 高 |
-| **FamilyPro**  | 退款/替换保障强             | 部分超低价产品经常缺货，需要抢，网站较新                       | 风险敏感，免费 AI 在线工具 | 高        |
-| **银河录像局** | 品类全、用户多、售后强      | 热门车位需抢                                                   | 长期重度（追剧 + AI）      | 高        |
-| **奈飞小铺**   | 运营久、短租灵活、自发车    | 界面较老，部分服务体验波动（2026，网友评论售后不满，疑似跑路） | 想要灵活租期用户           | 高        |
-| **星际放映厅** | 自动化 + 独立车位，体验均衡 | 平价格偏贵                                                     | 一站式买流媒体 + AI        | 高        |
-| **MetShop**    | 历史上价格低                | 2026 现状不稳，疑似停运                                        | 不建议新购                 | 低        |
-| **环球巴士**   | 价格低、运营久、品类多      | 部分账号有地区限制                                             | 流媒体优先、追求性价比     | 高        |
-| **飞行派**     | 月付友好、上手简单          | 规模略小于头部平台                                             | 新手、短期测试             | 高        |
-| **账号星球**   | 独立账号/批发能力强         | 非纯合租，价格偏高                                             | 独享或批量采购需求         | 中高      |
-| **银河拼车**   | 专注 ChatGPT Plus，共享/独享可选 | 品类单一，新收录，口碑待观察                              | 只想低价用 ChatGPT Plus    | 待观察    |
-| **云端小铺**   | AI 品类多（含 Grok、Cursor） | 新收录，口碑待观察                                            | 多个 AI 工具一起买         | 待观察    |
-| **声田合租**   | 专注 Spotify，方案可选      | 只有 Spotify                                                   | 只需要 Spotify             | 待观察    |
-| **GamsGo**     | 国际友好、交付快、覆盖广    | 部分用户反馈卖号风险                                           | 想一次买齐多种服务         | 中等      |
+| **EZsub**      | 本人账号充值 | 账号仍可能要求验证 | AI 订阅 | 未到账如何处理 |
+| **FamilyPro**  | 共享与充值 | 不同商品规则有别 | 多品类 | 能否退回原渠道 |
+| **银河录像局** | 流媒体、AI | 车位库存待查 | 追剧与办公 | 掉线补时吗 |
+| **奈飞小铺**   | 短租、自发车 | 营业与库存需另查 | 灵活租期 | 未成团能否退 |
+| **星际放映厅** | 本人账号升级 | 公开总价缺时长 | Plus 代充 | 能否补原号 |
+| **MetShop**    | Netflix、YouTube | 家庭要求 | 流媒体 | 被移除怎么办 |
+| **环球巴士**   | 流媒体与充值 | 活动期限 | 多平台比价 | 续费恢复原价吗 |
+| **飞行派**     | 数字订阅 | 域名跳转 | 月付 | 原订单找谁 |
+| **账号星球**   | 独立账号 | 邮箱控制权 | 独享 | 能否找回账号 |
+| **银河拼车**   | Plus 拼车 | 额度共享 | 多人方案 | 换号保留记录吗 |
+| **云端小铺**   | AI 工具 | 品类与规格不同 | 多模型 | 何时交付 |
+| **声田合租**   | 音乐与视频 | 成员资格 | Spotify | 移除后如何处理 |
+| **GamsGo**     | 多品类 | 币种与地区 | 跨币种比价 | 汇差由谁承担 |
 
-## 选购建议（仅供参考）
+## 商家报价对应什么商品
 
-- **求稳 + 求全**：优先看 `银河录像局`、`FamilyPro`
-- **最低价流媒体**：优先看 `环球巴士`、`FamilyPro`、`GamsGo`
+下列信息来自商家公开页面。本次未下单验证库存、到账速度、退款或长期可用性。报价仅用于区分商品，不能据此判断平台是否获得上游授权。
+
+| 商家 | 2026 年 12 月 30 日可查到的说明 | 比价时注意 |
+| --- | --- | --- |
+| <a href="https://galaxyshare.top/" rel="nofollow">银河拼车</a> | ChatGPT Plus 五人共享标价每月 38 元，四人共享每月 48 元 | 页面注明额度共享，仍受个人账号规则限制 |
+| <a href="https://www.ezsub.com/zh-cn/blog/chatgpt-recharge-guide" rel="nofollow">EzSub</a> | 本人账号 Plus 充值指南列出 168 元、30 天 | 与多人共用账号的价格不能直接比较 |
+| <a href="https://familypro.io/en/blog/cheap-chatgpt-plus" rel="nofollow">FamilyPro</a>、<a href="https://www.gamsgo.com/zh" rel="nofollow">GamsGo</a> | 页面区分共享和个人账号充值 | 同一家商店可能有多种商品，先核实所选规格 |
+| <a href="https://www.naifeistation.com/index/buy?id=241" rel="nofollow">星际放映厅</a> | 有为本人账号升级的商品说明 | 未确认总价对应的服务期 |
+| <a href="https://metshop.cn/" rel="nofollow">蜜糖商店</a>、<a href="https://hezu.life/" rel="nofollow">声田合租</a> | 前者介绍 Netflix、YouTube 合租，后者列出音乐、视频和 AI 会员 | 首页介绍无法证明具体车位有货或赔付有效 |
+| <a href="https://ycloudshop.com/" rel="nofollow">云端小铺</a> | 页面列出 ChatGPT、Claude 等商品分类 | 分类名无法判断交付的是账号还是充值服务 |
+
+银河录像局和银河拼车是两个不同的站点。对银河录像局、环球巴士、账号星球、奈飞小铺和飞行派，本次没有核实到同一规格下的价格、库存及完整售后条件。无法读取商品页也不足以判断商家停运。
+
+## 选购建议（仅供参考） {#选购建议仅供参考}
+
+以下按需求列出查询入口，未对平台稳定性做排名。
+
+- **多品类订阅**：对照 `银河录像局`、`FamilyPro`
+- **流媒体比价**：对比环球巴士、FamilyPro、GamsGo 的同地区、同周期、同人数报价。
 - **新手或短期试水**：优先看 `飞行派`、`奈飞小铺`、`GamsGo`
-- **AI工具**：优先看 `EZsub`（优惠码 {{< copy-code "XK135M" >}}）、`FamilyPro`、`云端小铺`、`GamsGo`
+- **AI 工具**：按商品比较 `EZsub`（历史优惠码 {{< copy-code "XK135M" >}}）、`FamilyPro`、`云端小铺`、`GamsGo`
 - **只要 ChatGPT Plus 拼车**：看 `银河拼车`
 - **只要 Spotify**：看 `声田合租`
-- **需要独享账号**：补充看 `星际放映厅``账号星球`
-- **各种账号**： 优先`账号星球`
+- **需要独享账号**：查看星际放映厅、账号星球具体交付的邮箱和找回权限。
+- **Gemini 合租、Gemini 拼车或 Grok 合租**：先问是个人账号共用、成员邀请还是其他形式。合租面板能登录，也不能证明有独立账号和独立额度。
 
 ## 使用前避坑清单
 
-- 先月付 1-2 个月，稳定后再年付
+- 比较月付和年付的首笔支出、续费单价及提前终止条件
 - 不要把所有服务压在同一平台
 - 查看官网实时库存、活动价、退款规则
 - 优先选有备案、运营时间长、售后公开透明的平台
 - 涉及 AI 工具时，确认地区与手机号等验证条件
+
+## “质保 30 天”能赔什么
+
+假如第 10 天突然无法登录，换一个账号、补足剩余天数和退还未使用部分的费用，结果完全不同。需要保留原有聊天记录的人，即使拿到了替换账号，也可能拿不回原记录。
+
+下单前请商家用文字说明以下三项，连同商品页和订单一起保存。
+
+1. 服务期从付款、发货还是首次登录开始计算？
+2. 管理员移除成员、账号停用或额度用尽时，哪些情况受理？
+3. 原账号无法继续使用时，能否退款，按什么金额计算，退回原付款渠道还是店内余额？
 
 > 本文仅用于信息整理与风险提示，不构成任何平台背书。  
 > 平台价格、库存与规则变化很快，请以官网实时信息为准。

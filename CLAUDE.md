@@ -12,15 +12,16 @@ This template is designed for quickly building a **Hugo + Blowfish** multilingua
 ## Default content workflow (recommended order)
 
 1. **Keyword & intent** (CN phrasing, `geo=CN`): `.agents/skills/blog-seo-keyword-select/SKILL.md`
-2. **Draft writing** (E-E-A-T + CN voice & structure): `.agents/skills/blog-seo-content-create/SKILL.md`
-3. **Post-draft checks** (TD / SEO100 / E-E-A-T gate): `.agents/skills/blog-seo-content-check/SKILL.md`
-4. **File naming / frontmatter / multilingual / build validation**: `.agents/skills/generate-blog-workflow/SKILL.md`
+2. **交际目的和起草**。先读 [linguistic-writing-refiner](skills/linguistic-writing-refiner/SKILL.md)，明确读者、问题、证据和表达意图。本站选材、实测、E-E-A-T 与内容定位沿用 [.agents/skills/blog-seo-content-create/SKILL.md](.agents/skills/blog-seo-content-create/SKILL.md)。
+3. **语言审校**。按上述语言 Skill 检查语义、语法、语用、篇章和读者可能的误解。单独审稿、翻译或润色也从这里进入。审稿默认只给诊断。
+4. **Post-draft checks** (TD / SEO100 / E-E-A-T gate): `.agents/skills/blog-seo-content-check/SKILL.md`
+5. **File naming / frontmatter / multilingual / build validation**: `.agents/skills/generate-blog-workflow/SKILL.md`. 修改标题、摘要或表格后，再独立检查其中的条件、来源与结论。
 
-E-E-A-T self-check: `.agents/skills/blog-seo-content-create/references/eeat-cn-writing.md`  
-De-AI (platform-adapted, not wholesale humanizer): `.agents/skills/blog-seo-content-create/references/cn-anti-ai.md`
+语言表达有冲突时以 linguistic-writing-refiner 为准。本站旧版 [中文编辑案例](.agents/skills/blog-seo-content-create/references/cn-anti-ai.md) 只供诊断参考。人称、禁词、句式、段长和重复次数均不能单独决定改写。保留事实核查、[E-E-A-T 自检](.agents/skills/blog-seo-content-create/references/eeat-cn-writing.md) 与 SEO 检查，不能为满足形式要求改变事实或虚构经验。
 
 ## Skills included in this template
 
+- `skills/linguistic-writing-refiner/`
 - `.agents/skills/blog-seo-keyword-select/`
 - `.agents/skills/blog-seo-content-create/`
 - `.agents/skills/blog-seo-content-check/`

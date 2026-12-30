@@ -1,7 +1,7 @@
 ---
 title: "2026年中国大模型API知识蒸馏现状深度解析：从工业规模蒸馏攻击到灰产中转站生态"
-description: "深度解析2026年中国大模型行业广泛采用的 API 蒸馏现象，探讨其背后的算力成本、出口管制因素，以及支撑这一生态的灰产中转站产业链和未来技术趋势。从Anthropic公开指控到coding agent爆发带来的算力饥渴，系统梳理黑盒API偷学的商业逻辑、实际效果与潜在合规风险，洞察中国大模型走向自主创新的长期博弈。"
-summary: "深度解析2026年中国大模型行业广泛采用的 API 蒸馏现象，探讨其背后的算力成本、出口管制因素，以及支撑这一生态的灰产中转站产业链和未来技术趋势。从Anthropic公开指控到coding agent爆发带来的算力饥渴，系统梳理黑盒API偷学的商业逻辑、实际效果与潜在合规风险，洞察中国大模型走向自主创新的长期博弈。"
+description: "深度解析2026年中国大模型行业围绕 API 蒸馏的争议，探讨其背后的算力成本、出口管制因素，以及支撑这一生态的灰产中转站产业链和未来技术趋势。从Anthropic公开指控到coding agent爆发带来的算力饥渴，系统梳理黑盒 API 蒸馏的商业逻辑、实际效果与潜在合规风险，洞察中国大模型走向自主创新的长期博弈。"
+summary: "深度解析2026年中国大模型行业围绕 API 蒸馏的争议，探讨其背后的算力成本、出口管制因素，以及支撑这一生态的灰产中转站产业链和未来技术趋势。从Anthropic公开指控到coding agent爆发带来的算力饥渴，系统梳理黑盒 API 蒸馏的商业逻辑、实际效果与潜在合规风险，洞察中国大模型走向自主创新的长期博弈。"
 date: "2026-06-25"
 updatedDate: "2026-06-25"
 tags: ["大模型","蒸馏"]
@@ -17,9 +17,9 @@ showDateUpdated: true
 translationKey: "china-llm-api-distillation-relay-station-2026"
 ---
 
-2026 年，人工智能领域最受关注的现象之一，是中国大模型公司对前沿模型的大规模蒸馏。从 Anthropic 公开指控阿里巴巴 Qwen 相关实验室进行“工业规模蒸馏攻击”，到行业内广泛讨论的[灰产中转站（Relay Station）生态](/articles/api-zhongjuanzhan-duibi-ceping-2026/)，再到 coding agent 爆发带来的 token 需求激增，这一现象已从技术细节演变为影响全球 AI 竞争格局的战略议题。
+讨论中国大模型蒸馏时，常有人把调用量、训练用途和违规行为放在一起说。比如，开发者让 coding agent 反复修改代码，和实验室批量收集模型回答做训练，都可能产生大量 API 请求。仅凭一家[灰产中转站（Relay Station）](/articles/api-zhongjuanzhan-duibi-ceping-2026/)的 token 消耗量，区分不了这两种用途。
 
-本文将系统梳理当前中国大模型蒸馏的现状，解析其技术本质、商业逻辑与地缘背景。
+要判断一项“工业规模蒸馏攻击”的指控，得先看谁收集了哪些输出、这些输出如何用于训练，再看服务商据什么把请求归到某家实验室。下文结合 Anthropic 的公开报告，讨论技术原理、算力成本和出口管制对这门生意的影响。
 
 ## 一、什么是蒸馏？传统蒸馏与 API 蒸馏的区别
 
@@ -56,7 +56,7 @@ translationKey: "china-llm-api-distillation-relay-station-2026"
 
 ## 三、当前现状：参与者、规模与灰产中转站生态
 
-根据公开信息和行业讨论，参与大规模蒸馏的中国实验室包括 Qwen（阿里巴巴）、DeepSeek、Moonshot、MiniMax、GLM（智谱）等。其中 Qwen 相关实验室被 Anthropic 点名进行了针对 Claude 的工业规模蒸馏（2026 年 4-6 月期间）。
+Anthropic 在[首份蒸馏攻击说明](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks)里点名 DeepSeek、Moonshot 和 MiniMax。**后续补充**：在 [2026 年 9 月的威胁情报报告](https://www.anthropic.com/threat-intelligence-report-september-2026)中，Anthropic 又单列了阿里巴巴 Qwen（通义实验室）相关活动。这里引用的是 Anthropic 对请求来源和用途的判断。不能把它对某一批请求的分析直接套到一家公司的全部模型上。
 
 更值得关注的是支撑这一需求的**灰产中转站（中转站 / Relay Station）生态**。这是一个高度专业化的灰色产业链，其具体模式可参考[国内常见API中转站对比测评](/articles/api-zhongjuanzhan-duibi-ceping-2026/)：
 
@@ -69,7 +69,7 @@ translationKey: "china-llm-api-distillation-relay-station-2026"
 这个生态的[核心商业逻辑与算力套利风险](/articles/ai-suanli-tao-li-api-zhuan-shou-hui-chan-falv-fengxian-2026/)包括：
 
 1. 利用 Pro 订阅的高 token 额度进行套利。
-2. 账号被封后的退款政策（尤其是 Anthropic）降低边际成本。
+2. 账号停用后能否退款会影响成本。估算时应核对实际退款记录，不能默认 Anthropic 会退还订阅费。
 3. 内部虚拟汇率和渠道倍率，进一步压低用户端价格（部分情况下可低至官方价格的 10-30%）。针对想要低成本获取token的用户，[中转站购买Claude Token的门道](/articles/how-to-buy-cheap-claude-tokens-china-transfer-station-2026/)十分深厚。
 4. 部分中转站专门开设“蒸馏通道”，服务模型训练需求。
 

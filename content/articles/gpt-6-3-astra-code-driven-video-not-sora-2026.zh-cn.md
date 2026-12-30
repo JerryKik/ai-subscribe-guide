@@ -23,9 +23,9 @@ images:
 
 12 月 11 日，OpenAI 发了 GPT-6.3 Astra。<a href="https://x.com/OpenAI/status/2131466959531442389" rel="nofollow">官方发布帖</a>配了一段视频，还写明这段也是它做的。我当时心里第一句就是：Sora 的替代来了？
 
-后来把官方博客、API 模型页和帮助中心翻了一遍，又在 Codex 里自己做了两版苏州宣传片《一弧姑苏》。先把结论说死：**它做视频，靠写代码再渲染，不是像 Sora 那样直接吐画面。** Sora 停了以后，官方也写明了，目前没有一对一替代。
+我在 Codex 里做了两版苏州宣传片《一弧姑苏》，又对照了官方博客、API 模型页和帮助中心。**这两版片子都是 GPT-6.3 Astra 先写代码，再由程序渲染出画面。** 如果你想像用 Sora 那样，输入一句话就让视频模型直接生成镜头，两者的做法有很大差别。按当时的官方说明，Sora 停止服务后还没有一对一的替代产品。
 
-先看新版成片，24 秒，建议开声音。盯第 8.5 秒评弹、第 9 秒苏扇、第 10 秒水巷，这三段连着看最有意思。
+先看新版成片，24 秒。建议开着声音看一遍，再静音看一次。第 8.5 秒听到评弹的拨弦声时，留意手指有没有动。第 9 秒看苏扇有没有被画框裁掉，第 10 秒再看镜头如何转到水巷。后面我会把最容易看漏的半秒拆成 12 帧。
 
 <video controls playsinline preload="metadata" poster="/ai-subscribe-guide/media/gpt-6-3-suzhou/bridge.jpg" src="/ai-subscribe-guide/media/gpt-6-3-suzhou/v2.mp4" aria-label="新版《一弧姑苏》，24 秒">
 </video>

@@ -1,7 +1,7 @@
 ---
 title: "2026年如何在中国低价购买Claude Tokens：中转站灰产经济与KYC困局"
 headline: "如何在中国低价购买 Claude Tokens：中转站经济解析"
-description: "2026年GitHub与淘宝公开运行的Claude中转站，让中国用户以原价一成购买tokens。译介牛津中国政策实验室Zilan Qian发表于ChinaTalk的深度长文：地理封锁、活体KYC、账户监控为何难挡中转站，以及加价、模型替换与日志变现如何叠加（截至2026-05-19）。"
+description: "2026年GitHub与淘宝公开运行的Claude中转站，让中国用户以原价一成购买tokens。译介牛津中国政策实验室Zilan Qian 发表于ChinaTalk的深度长文：地理封锁、活体KYC、账户监控为何难挡中转站，以及加价、模型替换与日志变现如何叠加（截至2026-05-19）。"
 summary: "白宫与 Anthropic 聚焦的「蒸馏代理」之下，还有更大规模的中转站灰产：中国开发者常以官方价约一成使用 Claude。本文为 Zilan Qian 原文的完整中文译介。"
 date: 2026-05-19
 lastmod: 2026-05-19
@@ -21,7 +21,9 @@ images:
   - images/claude/claude-code-help.webp
 ---
 
-> **译注**：本文为 Zilan Qian发表于 ChinaTalk 的 [How to Buy Cheap Claude Tokens in China](https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in) 的完整中文翻译，基于原文全文译出，未删节核心论点与案例。
+> **译注**：本文为 Zilan Qian 发表于 ChinaTalk 的 [How to Buy Cheap Claude Tokens in China](https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in) 的完整中文翻译，基于原文全文译出，未删节核心论点与案例。
+>
+> **阅读提示**：标题里的“低价”是原作者调查的问题。文中提到的“一成价格”来自当时的渠道案例，不能当作今天的报价。往下读时，可以沿着一笔请求看三件事：谁收钱、谁提供模型、谁能看到输入和输出。下文的第一人称和判断均保留原作者视角。
 
 ## 中国转站经济解析
 

@@ -17,17 +17,19 @@ showReadingTime: true
 showDateUpdated: true
 ---
 
-最近这波 AI 生图热度明显是“接力式”上涨：前面 Gemini Nanobanana 把轻量创作与移动端体验带火，后面 GPT Image 2.0 又凭借更稳定的细节控制和风格表现，把“手机端随手生图”再推到一轮爆发期。很多人正是在这两波连续热点里，第一次认真尝试用 ChatGPT、Gemini、Grok 官方 APP 做高频生图。
+想在手机上用 ChatGPT、Gemini 或 Grok 官方 APP 生图，先看自己卡在哪一步。**商店搜不到 Grok、下载后一直转圈、登录后找不到生图入口，排查的方法各不相同。**
 
-但是，由于网络环境限制，很多被限制地区的用户会遇到同一个问题：ChatGPT、Gemini、Grok 的官方 APP 无法正常下载、登录或访问图像生成功能。
+- **Grok 无法下载**：先看应用商店能否打开官方产品页。若页面提示所在地区不可用，先核对商店地区和上架情况。能看到下载按钮但安装失败，再检查可用空间和系统版本。
+- **三个 APP 都打不开**：用同一部手机测试其他应用能否联网，再比较 Wi-Fi 和移动数据下的结果。
+- **能聊天却不能生图**：先看当前账号是否有图像工具，页面有没有额度或地区提示。可以发送文字，不代表一定能生成图片。
 
-这篇文章给你一套最稳、最容易上手的路径：**第一次用电脑做代理转发，让手机先“通路”；第二次开始直接用手机代理 APP 独立连接，无需再开电脑。**
+如果你是为了试 Gemini Nanobanana 或 GPT Image 2.0 才安装这些 APP，只有卡在网络连接这一步时，才需要看下面的两阶段配置。第一次用电脑转发，之后由手机独立连接。网络接通后，仍要分别确认服务地区和账号权限。
 
 > 法律与合规提醒：网络代理在不同地区有不同政策与合规要求，属于需要自行评估风险的行为。本文仅提供个人学习与网络配置思路，不构成法律建议。
 
 ## 先看结论：两阶段方案最省事
 
-- **第一次（必须）**：电脑安装 Clash 并开启局域网代理，手机借电脑代理完成外网访问、下载安装官方 APP。
+- **第一次（本文演示）**：电脑安装 Clash 并开启局域网代理，手机通过电脑测试连接，再尝试下载安装官方 APP。
 - **第二次及以后（推荐）**：手机直接安装 Clash Meta（Android）或 Shadowrocket（iOS），之后独立连接，不再依赖电脑。
 
 ## 准备工作（开始前 3 分钟）
@@ -122,7 +124,7 @@ showDateUpdated: true
 
 如果这里不知道怎么付费，不想折腾，可以用下载好`Shadowrocket`的 apple id 登录进行下载（缺点是无法持续更新，更新软件权限是绑定 apple id），然后提出，注意登录的时候只退出 apple store 的账号，不需要退出设置里面的账号。之后可切回常用 Apple ID，Shadowrocket 通常仍可继续使用。
 
-如果需要点击👉：[**美区 Apple ID**](https://familypro.io/en/products/apple-id?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=mainland-users-chatgpt-gemini-grok-official-app-image-generation-guide-2026&utm_content=pos-middle-01&invite=067a0d99&promo=qyyx)
+第三方商品页（含推广链接）：[**美区 Apple ID**](https://familypro.io/en/products/apple-id?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=mainland-users-chatgpt-gemini-grok-official-app-image-generation-guide-2026&utm_content=pos-middle-01&invite=067a0d99&promo=qyyx)
 
 ### 再次验证
 
@@ -164,7 +166,7 @@ showDateUpdated: true
 
 ### 3）第一次无法下载 Clash Meta / Shadowrocket
 
-通常是因为你还没完成“电脑转发”这一步。先回到第一步把手机外网通路打通，再下载手机代理 APP。
+先看下载页面给出的提示。如果是商店未上架或系统版本不兼容，重复配置电脑转发无法解决。若所有下载都超时，再回到第一步检查手机连接。
 
 ### 4）速度慢或图片生成超时
 
@@ -186,4 +188,4 @@ showDateUpdated: true
 - **第一次**花 20-30 分钟，用电脑 Clash 帮手机建立“首次通路”；
 - **之后**改用手机 Clash Meta/Shadowrocket 独立连接，随开随用。
 
-按这个流程操作，大多数用户都能稳定用上 ChatGPT、Gemini、Grok 官方 APP 的生图能力，不再反复踩坑。
+最后断开电脑转发，用手机单独打开 APP，试着发送一句话，再生成一张简单的图片。若文字能发、图片失败，记下完整报错，分别检查图像额度和功能资格。这样下次遇到同样的问题，就知道从哪一步开始查。

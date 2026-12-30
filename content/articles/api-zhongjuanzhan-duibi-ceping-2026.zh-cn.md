@@ -20,17 +20,19 @@ showDateUpdated: true
 
 2026 年七家国内 API 中转站，按模型、价格、发票和接入来选：一个 Key 调很多模型选 <a href="https://zenmux.ai/?utm_source=jerrykik.github.io&utm_medium=referral&utm_campaign=api-zhongjuanzhan-duibi-ceping-2026" rel="nofollow">zenmux</a>，人民币标价且图像视频也在同一张价格页的看 <a href="https://icodeeasy.ai/register?code=INV_U873V9" rel="nofollow">I Code Easy</a>，Claude Code / Codex 要人民币和发票选 <a href="https://galaxisrouter.com/sign-up?aff=GQEv" rel="nofollow">GalaxisRouter</a>。
 
+**先确认你的程序能不能接入。** 如果代码里只能改 Base URL 和 API Key，先看支持按量调用的平台。需要安装专用客户端的月套餐，即使列着同一个模型，也未必能接进你的程序。下文价格按 2026 年 12 月 21 日的公开页面整理，部分链接含推广参数。
+
 ## 中转站是什么？为什么开发者需要它？
 
-OpenAI、Claude 的官方域名在国内经常打不开，官方又多半只收海外信用卡，注册还要海外手机号。中转站给你一个 Base URL 和一把 Key，用来调 GPT、Claude、Gemini，有的还能调图像和视频。
+开发者用 API 中转站，常见需求是让一套程序调用 GPT、Claude、Gemini，或把图像和视频接口接在一起。接入前先查服务地区、付款条件和接口兼容性，再决定是否迁移。
 
-官方 Claude Opus 用得猛，一天几十到上百美元都有。中转站靠批量采购、企业协议或地区价差打折，宣传里常见三折到一折。真实单价以各站价目页为准。
+看到“一折”“三折”时，先看商家拿什么价格作比较。假设一次请求输入 1 万 token、输出 2 千 token，报价单位是每百万 token，那么这次的基础费用就是输入单价 × 0.01 加输出单价 × 0.002。缓存和其他费用另算。折扣本身不能证明模型来源。
 
 用之前先知道这几件事：
 
 - 付了 Opus 的钱，跑出来的可能是 Haiku 或别的模型。本站另有一篇 [低价买 Claude Token 和中转站怎么赚钱](/articles/how-to-buy-cheap-claude-tokens-china-transfer-station-2026/)。
 - 号池类在官方收紧风控时更容易断。
-- 有的站会留 Prompt 和输出，拿去训练或倒卖。超低价站更常见这种做法。
+- 请求内容会经过中转服务。发送客户资料或代码前，先查提示词和输出保留多久、谁能访问、能否删除。没有明确说明时，用脱敏样例测试。
 - 没授权就转售境外模型 API，在数据出境和生成式 AI 监管上有法律风险，见 [API 转售的法律风险](/articles/ai-suanli-tao-li-api-zhuan-shou-hui-chan-falv-fengxian-2026/)。能核对到来源的聚合站，比纯号池好查。
 
 ---
@@ -62,6 +64,7 @@ OpenAI、Claude 的官方域名在国内经常打不开，官方又多半只收�
 - **来源**：号池拼车，共享官方订阅账号，直连 Claude。高峰期会受风控影响。
 - **接入**：必须装 ReClaude 客户端。Claude Code，以及 Claude 桌面端的 Chat / Cowork / Design；文档还写了 VS Code 和 Cursor。不能拿普通 API Key 按 token 自己调。
 - **价格**：官网和文档一致，文档最后修改 2026-12-08。Max 两人拼车 ¥800/月，独享 Max ¥1500/月，独享 Ultra ¥2800/月。按订阅额度计费。按量套餐 2026-10-28 下线。Codex 是另一套组织，不在这三档里。文档写了封号换号质保。
+- **ReClaude 优惠码怎么用？** [订阅说明](https://docs.reclaude.ai/account/subscription)把代理优惠码和兑换码分开处理。以升级订单为例，部分升级路径可用代理优惠码，但不接受兑换码。先选目标套餐，再看原订单抵扣和折后实付。本文没有可验证的通用优惠码。
 - **推荐指数：★★★☆☆**。能接受必须用客户端的人可以看。
 
 号池能把价格压得很低，中断也多。预算紧、断了能等的人可以用；要一直在线的生产调用，别放在这里。
